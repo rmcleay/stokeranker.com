@@ -5,10 +5,10 @@ description = 'How to try StokeRanker, use the forecasts, and get in touch.'
 
 ## How do I get access?
 
-- **iPhone, iPad, and Apple Watch:** install Apple’s TestFlight app, then open the [StokeRanker TestFlight beta](https://testflight.apple.com/join/22wk1tsR) on your iPhone or iPad and tap **Accept**. The Watch app comes with it.
+- **iPhone, iPad, and Apple Watch:** download [StokeRanker from the App Store](https://apps.apple.com/au/app/stokeranker/id6831031645) on your iPhone or iPad. The Watch app comes with it.
 - **Any browser:** open the web app at [beta.stokeranker.com](https://beta.stokeranker.com/).
 
-No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto:hello@stokeranker.com).
+No account or sign-up is needed. Want new features before they reach the App Store? Join the [TestFlight beta](https://testflight.apple.com/join/22wk1tsR). Questions? Email [hello@stokeranker.com](mailto:hello@stokeranker.com).
 
 ## Is it free?
 
@@ -16,7 +16,7 @@ Yes. It costs $0, with no subscription, no ads, and no paid tier. StokeRanker is
 
 ## Which devices does it support?
 
-The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. Install Apple’s TestFlight app to accept a beta invitation. The iPhone and iPad app also has Home Screen and Lock Screen widgets. The web app works in a modern browser, for forecasts only.
+The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. The iPhone and iPad app also has Home Screen and Lock Screen widgets. The web app works in a modern browser, for forecasts only.
 
 ## Where does it cover?
 
