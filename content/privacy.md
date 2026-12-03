@@ -24,8 +24,6 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 
 **Apple Maps.** The Map tab uses Apple’s MapKit, so Apple receives the requests needed to show the map, under [Apple’s privacy policy](https://www.apple.com/legal/privacy/). The map doesn’t show your location.
 
-**Webcams.** Some breaks show a webcam. Its image or video is loaded directly from the camera’s provider, which receives your IP address and the usual request details under its own privacy policy. We don’t receive or store that request. A webcam link opens the provider’s site in your browser.
-
 **Daily usage count.** Once a day, and again when you open more break forecasts that day, the app sends our server an anonymous count: a random ID the app made for itself, the app version, the breaks you follow, and how many times you opened each break’s forecast that day, with the model and forecast you used. We store only a scrambled (hashed) copy of the ID. It isn’t linked to spot checks, shared ratings, or any Apple identifier. We use it to see how many people use StokeRanker and which wave maps are worth drawing ahead of time. There is no setting to turn it off.
 
 **On your device.** The app remembers your choice of surfer, model, and forecast, and keeps the last forecast it downloaded so it can still show one offline. These stay on your device; your choices may be included in your device backups. Deleting the app removes them from the device.
@@ -66,8 +64,6 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **Which breaks to show.** If you choose to see only starred breaks or those near you, the web app keeps that choice in a preference cookie on your device for up to a year. The cookie holds the choice, the names of your starred breaks and, for Near me, the names of the breaks within the distance you picked, and your browser sends it with each forecast page so the server can draw the shorter list. For Near me the browser asks for your location; the page works out which breaks are nearby itself and keeps your approximate position (rounded to about a kilometre) in the browser’s storage. Your position is never sent to us, though the list of nearby breaks shows roughly which stretch of coast you’re on. Clearing the site’s data in your browser removes all of it.
 
-**Webcams.** Some break pages link to a webcam. The link opens the camera provider’s site, under its own privacy policy; the web app loads nothing from it.
-
 **Daily usage count.** The web app sends the same anonymous daily count as the app, from a random ID kept in your browser’s storage. Private windows and browsers that block site data send nothing, and clearing the site’s data removes the ID.
 
 **Feedback on a forecast.** If you send feedback, we store the reasons and comments you give, the forecast it was about (break, time, surfer profile, model, forecast, and score shown), the time and browser information, and your device record if you have one. Your IP address is used briefly to limit repeated submissions. Please don’t put personal or sensitive details in comments.
@@ -84,7 +80,7 @@ If you email us, we receive your address and whatever you write, and use them to
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight, and webcam providers for the images the app loads from them, as described above. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight as described above. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
 
 ## Keeping and deleting information
 
