@@ -46,6 +46,8 @@
       <p>Each surf gets a card with its rides drawn on satellite imagery of the beach. Open one for numbered rides, the longest ride and top speed, how long you were out, and the board you rode.</p>
       <ul class="ticks">
         <li>The forecast for that break and morning, beside what you surfed.</li>
+        <li>How far you paddled, as well as how far you rode.</li>
+        <li>A quick review of the waves it isn’t sure about, and no others.</li>
         <li>Rate the waves, and see how the score compares.</li>
         <li>Your own spots, for places that aren’t on the forecast.</li>
         <li>A weekly strip of surf days, and your streak.</li>
@@ -77,6 +79,22 @@
       {{ partial "device.html" (dict "name" "ipad-scoreboard" "width" 470 "class" "sb-ipad" "alt" "The Scoreboard on iPad for November: 22 rides in 6 surfs, distance, riding time, time in the water, ride rate, the wait between rides, bests this month, and favourite breaks and boards.") }}
       {{ partial "device.html" (dict "name" "iphone-scoreboard" "width" 250 "class" "sb-phone" "alt" "The Scoreboard on iPhone for November: 22 rides in 6 surfs, 22 more than October, 1161 metres ridden, 3 minutes 48 riding, 4 hours 11 minutes in the water, 5.3 rides an hour, and a median 7 minutes 36 between rides.") }}
     </div>
+  </div>
+</section>
+
+<section id="medals" class="section wrap">
+  <div class="section-heading centered"><p class="eyebrow">New · Medals</p><h2>Earn your stripes.</h2><p>24 kinds of medal, each with levels to climb, worked out from your surf log and dated the day you first got there, so imported surf history earns its medals too. Earn one anywhere in the app, and it’s revealed the next time you open StokeRanker. Share any medal, your Scoreboard, or a surf as a picture.</p></div>
+  <ul class="medal-row" aria-label="Some of the medals">
+    <li>{{ partial "medal.html" (dict "name" "waves" "alt" "Waves ridden medal: 100 waves, a hexagon, level 3 of 6.") }}</li>
+    <li>{{ partial "medal.html" (dict "name" "early" "alt" "Early starts medal: 10 surfs paddled out before 6:30 am, a burst, level 2 of 4.") }}</li>
+    <li>{{ partial "medal.html" (dict "name" "boards" "alt" "Quiver medal: 5 boards, a diamond, level 3 of 4.") }}</li>
+    <li>{{ partial "medal.html" (dict "name" "pumping" "alt" "Pumping days medal: 1 surf rated 4 or more, a burst, level 1 of 4.") }}</li>
+    <li>{{ partial "medal.html" (dict "name" "forecast-days" "alt" "Forecast days medal: 365 days, a hexagon, top level.") }}</li>
+  </ul>
+  <div class="cards three">
+    <article class="card"><p class="kicker">Surfing &amp; bests</p><h3>Waves, hours, and kilometres.</h3><p>Surfs, waves ridden, time in the water, distance, breaks surfed, and the boards in your quiver. Then your longest ride, top speed, most waves in one surf, and days you rated pumping.</p></article>
+    <article class="card"><p class="kicker">Habits</p><h3>Keep showing up.</h3><p>Days and weeks in a row, two surfs in a day, early starts, and surfing through all four seasons.</p></article>
+    <article class="card"><p class="kicker">Using the forecast</p><h3>Not just for Watch surfers.</h3><p>Surfing a break the day you checked it, rating your surfs, days you checked the forecast, breaks scouted, a second opinion from another model or forecast, and opening from a widget. Medals are worked out on your device and never sent.</p></article>
   </div>
 </section>
 

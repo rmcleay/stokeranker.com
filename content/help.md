@@ -20,12 +20,12 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-99 breaks on the NSW North Coast, from Port Macquarie to Tweed Heads, south to north:
+98 breaks on the NSW North Coast, from Port Macquarie to Tweed Heads, south to north:
 
 - **Port Macquarie to Point Plomer:** Lighthouse Beach, Shelly Beach, Nobbys Beach, Flynns Beach, Oxley Beach, Town Beach, North Breakwall, North Shore Beach, Queens Head, Point Plomer, Big Hill Point.
 - **Crescent Head and Hat Head:** Racecourse, Delicate Nobby, Goolawah, Crescent Head, Hungry Gate, Third Beach, Connors Beach, Hat Head.
 - **South West Rocks to Nambucca:** North Smoky, Gap Beach, Little Bay, South West Rocks Main Beach, South West Rocks Back Beach, Laggers Point, Grassy Head, Scotts Head, Nambucca Heads, Nambucca Main Beach, Valla Beach, Wenonah Head, Hungry Head, North Beach Mylestom.
-- **Coffs Coast:** Sawtell Southies, Sawtell Island, Sawtell Main, Sawtell Trapdoors, Gallows, North Wall, Park Beach, Macauleys, Diggers Beach, Sluttys, Moonee Beach, Shellys, Serenity, Emerald Beach, Sandy Beach, Woolgoolga Back Beach, Woolgoolga Beach, Mullaway, Mullawarra, Arrawarra, Corindi Beach, Red Rock.
+- **Coffs Coast:** Sawtell Southies, Sawtell Island, Sawtell Main, Sawtell Trapdoors, Gallows, North Wall, Park Beach, Macauleys, Diggers Beach, Moonee Beach, Shellys, Serenity, Emerald Beach, Sandy Beach, Woolgoolga Back Beach, Woolgoolga Beach, Mullaway, Mullawarra, Arrawarra, Corindi Beach, Red Rock.
 - **Wooli to Evans Head:** Wooli River Mouth, Wooli Beach, Diggers Camp, Minnie Water, Sandon, Sandon (north side), Brooms Head, Spooky Beach, Angourie Point, Yamba Main Beach, Turners Beach, Iluka North Wall, Iluka Bluff, Goanna Headland, Chinamans Beach, Evans Head North Wall.
 - **Ballina to Byron:** South Ballina, Ballina North Wall, Lighthouse Beach, Shelly Beach, Sharpes Beach, Flat Rock, Skennars Head, Boulder Beach, Lennox Point, Lennox Head Main Beach, Broken Head, Byron Main Beach, Clarkes Beach, The Pass, Wategos, Belongil.
 - **Brunswick to Tweed Heads:** Brunswick Heads, South Golden Beach, Pottsville, Hastings Point, Bogangar, Norries Head, Cabarita Beach, Kingscliff, Dreamtime Beach, Fingal Head, Letitia Spit, Duranbah.
@@ -36,9 +36,17 @@ More of the coast will be added over time. Each break is modelled on its own sea
 
 The first time you open StokeRanker it asks where you surf from, by your phone’s location or by searching for a town, and how far you’ll drive, from 5 to 100 km. The lists and rankings then show the breaks in that area, plus any you star, wherever they are on the coast. Tap the area chip at the top to change it.
 
+In the web app, the Breaks menu lists your starred breaks and your area’s. **See all breaks** opens the whole coast, area by area, with a search box and a star on each break.
+
 ## What do the scores mean?
 
 Each break gets a score out of 100 for each session, with a plain-word summary from *unsurfable* to *good*. The score depends on the surfer profile you choose (All-round, Mellow, or Performance), so a mellow morning and a punchy performance session can rank the breaks differently. Open a break to see the swell, wind, tide, and shelter behind its score. A higher score is an estimate, not a promise of good or safe surf.
+
+## How accurate is it?
+
+We compare the scores with spot checks of what the surf was really like, rated 0 to 5. As of December 2026, from over 50 checks, the **Live-Buoy Sets** model was out by 0.8 on average and **Everyday** by 1.1: usually within one rating step.
+
+That’s using the same day’s forecast and the measured wind, so days ahead will be less accurate. It’s weakest on big swells, and at sheltered corners on southerly swells. With only a few dozen checks so far, those figures will move as more come in.
 
 ## Why are there different models and forecast sources?
 
@@ -55,9 +63,11 @@ Open StokeRanker on your Apple Watch and start a surf before you paddle out. Wat
 
 Rate the waves first and the app then shows what the forecast said for the time you were out, so the forecast doesn’t sway your answer. The **Scoreboard** adds up your surfs for the week, month, year, and all time, with your bests and favourite breaks.
 
+**Medals** mark what you’ve done: 24 kinds, from waves ridden and early starts to breaks scouted on the forecast, each with levels to climb. You earn a medal wherever you do the thing, even opening the app from a widget, and it’s revealed the next time you open StokeRanker. See them all in **Surfs → Medals**, or **Settings → Medals** if you only use the forecast. Share a medal, your Scoreboard, or a surf as a picture with the share button.
+
 ## Can I report a forecast that looks wrong?
 
-Yes, please. Use the feedback button on a forecast, or email Rob with the break, date, time, and what you saw. Spot checks with photos are invite-only, for a small group of regular observers. Invited observers log them from the binoculars on a break page in the app, or in the web app. Ask Rob if you’d like to help.
+Yes, please. Tap **Something look wrong?** on a break’s forecast, in the app or the web app, or email Rob with the break, date, time, and what you saw. Spot checks with photos are invite-only, for a small group of regular observers. Invited observers log them from the binoculars on a break page in the app, or in the web app. Ask Rob if you’d like to help.
 
 ## Can I rely on it for safety?
 

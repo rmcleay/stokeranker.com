@@ -1,0 +1,7 @@
+{{- /* A medal badge from assets/images/medals/<name>.png (rendered from the app's own badge view), WebP at 1x and 2x.
+   Call with (dict "name" "waves" "width" 96 "alt" "…"). */ -}}
+{{- $img := resources.Get (printf "images/medals/%s.png" .name) -}}
+{{- $w := .width | default 96 -}}
+{{- $one := $img.Resize (printf "%dx webp q90" $w) -}}
+{{- $two := $img.Resize (printf "%dx webp q90" (math.Min (mul $w 2) $img.Width | int)) -}}
+<img src="{{ $one.RelPermalink }}" srcset="{{ $one.RelPermalink }} 1x, {{ $two.RelPermalink }} 2x" width="{{ $one.Width }}" height="{{ $one.Height }}" alt="{{ .alt }}" loading="lazy" decoding="async">

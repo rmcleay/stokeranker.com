@@ -246,3 +246,8 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
   .access-panel{padding:30px 22px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Medals on the Surf tracking page: a fanned row of badges under the heading. */
+.medal-row{display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,2vw,20px);list-style:none;margin:-20px auto 44px;padding:0;flex-wrap:wrap}
+.medal-row img{display:block;width:clamp(64px,14vw,96px);height:auto;filter:drop-shadow(0 10px 14px #021b2f33)}
+.medal-row li:nth-child(odd){transform:rotate(-6deg)}.medal-row li:nth-child(even){transform:translateY(-8px) rotate(5deg)}
+@media (prefers-reduced-motion:no-preference){.medal-row li{transition:transform .2s ease}.medal-row li:hover{transform:translateY(-12px) rotate(0)}}
