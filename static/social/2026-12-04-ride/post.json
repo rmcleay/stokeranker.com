@@ -1,0 +1,49 @@
+{
+  "kind": "ride",
+  "created": "2026-12-04T16:05+11:00",
+  "facts": {
+    "break": "Crescent Head",
+    "when": "2026-12-06T12:00+11:00",
+    "when_words": "Sunday 12pm",
+    "hand": "right",
+    "ride_m": 400,
+    "score": 68,
+    "set_face_m": 0.7,
+    "closes_out_mostly": false,
+    "area": "Port Macquarie",
+    "runners_up": [
+      {
+        "break": "Scotts Head",
+        "ride_m": 320,
+        "hand": "right",
+        "when_words": "Saturday 1pm",
+        "score": 51
+      },
+      {
+        "break": "Hastings Point",
+        "ride_m": 310,
+        "hand": "left",
+        "when_words": "Saturday 1pm",
+        "score": 66
+      }
+    ]
+  },
+  "caption_draft": "Longest ride on the forecast this week: Crescent Head, rights peeling for about 400 m on Sunday 12pm (score 68, sets around 0.7 m).\n\nThe map is modelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "portmacquarie",
+    "crescenthead",
+    "stokeranker"
+  ],
+  "images": [
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-ride/1.jpg",
+      "alt": "Map of Crescent Head for Sunday 12pm: Original: sets about 0.7 m; rights peel for up to ~400 m."
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-ride/2.jpg",
+      "alt": "The StokeRanker app's board: North Coast breaks ranked by score for a session."
+    }
+  ]
+}
