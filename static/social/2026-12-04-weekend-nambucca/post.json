@@ -1,0 +1,96 @@
+{
+  "kind": "weekend-nambucca",
+  "created": "2026-12-04T16:29+11:00",
+  "facts": {
+    "area": "Nambucca & Scotts Head",
+    "days": [
+      {
+        "day": "Saturday 5 Dec",
+        "sessions": [
+          {
+            "break": "Laggers Point",
+            "score": 69,
+            "band": "fair to good",
+            "time": "8am",
+            "face_m": 0.87,
+            "wind_kt": 6.6,
+            "limiting": "period"
+          },
+          {
+            "break": "Valla Beach",
+            "score": 64,
+            "band": "fair",
+            "time": "6am",
+            "face_m": 0.74,
+            "wind_kt": 1.8,
+            "limiting": "period"
+          },
+          {
+            "break": "Nambucca Heads",
+            "score": 62,
+            "band": "fair",
+            "time": "6am",
+            "face_m": 0.73,
+            "wind_kt": 1.8,
+            "limiting": "period"
+          }
+        ]
+      },
+      {
+        "day": "Sunday 6 Dec",
+        "sessions": [
+          {
+            "break": "Laggers Point",
+            "score": 72,
+            "band": "fair to good",
+            "time": "12pm",
+            "face_m": 0.85,
+            "wind_kt": 7.2,
+            "limiting": "limit"
+          },
+          {
+            "break": "Valla Beach",
+            "score": 68,
+            "band": "fair to good",
+            "time": "8am",
+            "face_m": 0.96,
+            "wind_kt": 0.4,
+            "limiting": "period"
+          },
+          {
+            "break": "Nambucca Heads",
+            "score": 60,
+            "band": "fair",
+            "time": "8am",
+            "face_m": 0.69,
+            "wind_kt": 0.4,
+            "limiting": "period"
+          }
+        ]
+      }
+    ],
+    "pick": {
+      "break": "Laggers Point",
+      "when_words": "Sunday 12pm",
+      "score": 72
+    }
+  },
+  "caption_draft": "Weekend outlook for Nambucca & Scotts Head 🌊\n\nSaturday: Laggers Point (69), Valla Beach (64), Nambucca Heads (62)\nSunday: Laggers Point (72), Valla Beach (68), Nambucca Heads (60)\n\nPick of the weekend: Laggers Point, Sunday 12pm.\n\nScores out of 100 for an all-round surfer. Free, no ads. Link in bio 🤙",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "nambucca",
+    "laggerspoint",
+    "stokeranker"
+  ],
+  "images": [
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-nambucca/1.jpg?v=63b1a8a9",
+      "alt": "Weekend outlook for Nambucca & Scotts Head: Saturday: Laggers Point 69, Valla Beach 64, Nambucca Heads 62; Sunday: Laggers Point 72, Valla Beach 68, Nambucca Heads 60"
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-nambucca/2.jpg?v=c57f22a1",
+      "alt": "The StokeRanker app's board: Brunswick Heads, Kingscliff and North Shore Beach ranked for a dawn session."
+    }
+  ]
+}
