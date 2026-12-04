@@ -1,6 +1,6 @@
 {
   "kind": "ride",
-  "created": "2026-12-04T16:05+11:00",
+  "created": "2026-12-04T16:15+11:00",
   "facts": {
     "break": "Crescent Head",
     "when": "2026-12-06T12:00+11:00",
@@ -28,7 +28,7 @@
       }
     ]
   },
-  "caption_draft": "Longest ride on the forecast this week: Crescent Head, rights peeling for about 400 m on Sunday 12pm (score 68, sets around 0.7 m).\n\nThe map is modelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙",
+  "caption_draft": "Best long peel on the forecast this week: Crescent Head, with rights running down the line on Sunday 12pm (score 68, sets around 0.7 m).\n\nThe map is modelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙",
   "hashtags": [
     "surfforecast",
     "northcoastnsw",
@@ -43,7 +43,7 @@
     },
     {
       "url": "https://stokeranker.com/social/2026-12-04-ride/2.jpg",
-      "alt": "The StokeRanker app's board: North Coast breaks ranked by score for a session."
+      "alt": "The StokeRanker app's board: Brunswick Heads, Kingscliff and North Shore Beach ranked for a dawn session."
     }
   ]
 }
