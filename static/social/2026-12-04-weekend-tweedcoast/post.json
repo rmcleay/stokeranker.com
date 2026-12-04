@@ -1,0 +1,96 @@
+{
+  "kind": "weekend-tweedcoast",
+  "created": "2026-12-04T16:29+11:00",
+  "facts": {
+    "area": "Tweed Coast",
+    "days": [
+      {
+        "day": "Saturday 5 Dec",
+        "sessions": [
+          {
+            "break": "Bogangar",
+            "score": 68,
+            "band": "fair to good",
+            "time": "6am",
+            "face_m": 0.87,
+            "wind_kt": 10.7,
+            "limiting": "period"
+          },
+          {
+            "break": "Hastings Point",
+            "score": 67,
+            "band": "fair to good",
+            "time": "6am",
+            "face_m": 0.74,
+            "wind_kt": 6.7,
+            "limiting": "period"
+          },
+          {
+            "break": "Dreamtime Beach",
+            "score": 54,
+            "band": "poor to fair",
+            "time": "6am",
+            "face_m": 0.59,
+            "wind_kt": 8.7,
+            "limiting": "limit"
+          }
+        ]
+      },
+      {
+        "day": "Sunday 6 Dec",
+        "sessions": [
+          {
+            "break": "Hastings Point",
+            "score": 64,
+            "band": "fair",
+            "time": "8am",
+            "face_m": 0.74,
+            "wind_kt": 5.0,
+            "limiting": "period"
+          },
+          {
+            "break": "Dreamtime Beach",
+            "score": 38,
+            "band": "poor",
+            "time": "6am",
+            "face_m": 0.69,
+            "wind_kt": 5.0,
+            "limiting": "limit"
+          },
+          {
+            "break": "Letitia Spit (Tweed South Wall)",
+            "score": 34,
+            "band": "poor",
+            "time": "6pm",
+            "face_m": 1.64,
+            "wind_kt": 9.1,
+            "limiting": "limit"
+          }
+        ]
+      }
+    ],
+    "pick": {
+      "break": "Bogangar",
+      "when_words": "Saturday 6am",
+      "score": 68
+    }
+  },
+  "caption_draft": "Weekend outlook for Tweed Coast 🌊\n\nSaturday: Bogangar (68), Hastings Point (67), Dreamtime Beach (54)\nSunday: Hastings Point (64), Dreamtime Beach (38), Letitia Spit (Tweed South Wall) (34)\n\nPick of the weekend: Bogangar, Saturday 6am.\n\nScores out of 100 for an all-round surfer. Free, no ads. Link in bio 🤙",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "tweedcoast",
+    "bogangar",
+    "stokeranker"
+  ],
+  "images": [
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-tweedcoast/1.jpg?v=7fadd745",
+      "alt": "Weekend outlook for Tweed Coast: Saturday: Bogangar 68, Hastings Point 67, Dreamtime Beach 54; Sunday: Hastings Point 64, Dreamtime Beach 38, Letitia Spit (Tweed South Wall) 34"
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-tweedcoast/2.jpg?v=c57f22a1",
+      "alt": "The StokeRanker app's board: Brunswick Heads, Kingscliff and North Shore Beach ranked for a dawn session."
+    }
+  ]
+}
