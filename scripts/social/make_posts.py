@@ -146,8 +146,14 @@ def cta_slide() -> tuple[Image.Image, str]:
 # ---------------------------------------------------------------- posts
 
 def save(kind: str, slides, facts: dict, caption: str, tags: list[str]) -> Path:
-    folder = OUT / f"{datetime.now(SYDNEY).date().isoformat()}-{kind}"
-    folder.mkdir(parents=True, exist_ok=True)
+    # never into an existing folder: Buffer serves a post's images from their URL until it goes out, so a second
+    # run the same day gets <date>-<kind>-2 rather than replacing images a scheduled post still shows
+    base = OUT / f"{datetime.now(SYDNEY).date().isoformat()}-{kind}"
+    folder, n = base, 1
+    while folder.exists():
+        n += 1
+        folder = base.with_name(f"{base.name}-{n}")
+    folder.mkdir(parents=True)
     images = []
     for i, (img, alt) in enumerate(slides, 1):
         name = f"{i}.jpg"
