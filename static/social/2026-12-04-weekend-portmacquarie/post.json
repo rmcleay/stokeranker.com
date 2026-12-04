@@ -1,0 +1,96 @@
+{
+  "kind": "weekend-portmacquarie",
+  "created": "2026-12-04T16:29+11:00",
+  "facts": {
+    "area": "Port Macquarie",
+    "days": [
+      {
+        "day": "Saturday 5 Dec",
+        "sessions": [
+          {
+            "break": "Town Beach",
+            "score": 82,
+            "band": "good",
+            "time": "6am",
+            "face_m": 1.26,
+            "wind_kt": 11.8,
+            "limiting": "period"
+          },
+          {
+            "break": "North Breakwall (Hastings River)",
+            "score": 74,
+            "band": "fair to good",
+            "time": "6am",
+            "face_m": 0.83,
+            "wind_kt": 11.8,
+            "limiting": "period"
+          },
+          {
+            "break": "Oxley Beach",
+            "score": 65,
+            "band": "fair",
+            "time": "6am",
+            "face_m": 0.79,
+            "wind_kt": 11.8,
+            "limiting": "limit"
+          }
+        ]
+      },
+      {
+        "day": "Sunday 6 Dec",
+        "sessions": [
+          {
+            "break": "Hungry Gate",
+            "score": 76,
+            "band": "fair to good",
+            "time": "6pm",
+            "face_m": 1.05,
+            "wind_kt": 11.7,
+            "limiting": "limit"
+          },
+          {
+            "break": "Connors Beach",
+            "score": 58,
+            "band": "fair",
+            "time": "8am",
+            "face_m": 0.84,
+            "wind_kt": 0.7,
+            "limiting": "period"
+          },
+          {
+            "break": "Crescent Head",
+            "score": 58,
+            "band": "fair",
+            "time": "8am",
+            "face_m": 0.7,
+            "wind_kt": 0.5,
+            "limiting": "period"
+          }
+        ]
+      }
+    ],
+    "pick": {
+      "break": "Town Beach",
+      "when_words": "Saturday 6am",
+      "score": 82
+    }
+  },
+  "caption_draft": "Weekend outlook for Port Macquarie 🌊\n\nSaturday: Town Beach (82), North Breakwall (Hastings River) (74), Oxley Beach (65)\nSunday: Hungry Gate (76), Connors Beach (58), Crescent Head (58)\n\nPick of the weekend: Town Beach, Saturday 6am.\n\nScores out of 100 for an all-round surfer. Free, no ads. Link in bio 🤙",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "portmacquarie",
+    "townbeach",
+    "stokeranker"
+  ],
+  "images": [
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-portmacquarie/1.jpg?v=5918eaa3",
+      "alt": "Weekend outlook for Port Macquarie: Saturday: Town Beach 82, North Breakwall (Hastings River) 74, Oxley Beach 65; Sunday: Hungry Gate 76, Connors Beach 58, Crescent Head 58"
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-04-weekend-portmacquarie/2.jpg?v=c57f22a1",
+      "alt": "The StokeRanker app's board: Brunswick Heads, Kingscliff and North Shore Beach ranked for a dawn session."
+    }
+  ]
+}
