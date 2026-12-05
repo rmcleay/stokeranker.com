@@ -128,7 +128,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 /* Watch steps */
 .watch-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .watch-steps li{padding:28px 26px;background:#fff;border-radius:var(--radius);box-shadow:0 1px 0 var(--line),0 20px 40px -28px #021b2f59;text-align:center}
-.watch-steps .device{width:min(78%,240px);margin:0 auto 22px}
+.watch-steps .device{width:min(78%,240px);margin:0 auto 22px;filter:none}   /* the device shadow reads as a grey panel on the white cards */
 .watch-steps h3 span{display:inline-grid;place-items:center;width:1.7em;height:1.7em;margin-right:.4em;border-radius:50%;background:var(--sun);color:var(--abyss);font-size:.85em}
 .watch-steps p{color:var(--muted);font-size:var(--fs-md);margin:0}
 
