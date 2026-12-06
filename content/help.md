@@ -25,6 +25,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 - **Lake Macquarie:** Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
 - **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
 - **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach.
+- **Coming soon: Port Stephens to Port Macquarie.** Seal Rocks, Pacific Palms, Forster, Old Bar, Diamond Head and Lake Cathie are being modelled now.
 - **Port Macquarie to Point Plomer:** Lighthouse Beach, Shelly Beach, Nobbys Beach, Flynns Beach, Oxley Beach, Town Beach, North Breakwall, North Shore Beach, Queens Head, Point Plomer, Big Hill Point.
 - **Crescent Head and Hat Head:** Racecourse, Delicate Nobby, Goolawah, Crescent Head, Hungry Gate, Third Beach, Connors Beach, Hat Head.
 - **South West Rocks to Nambucca:** North Smoky, Gap Beach, Little Bay, South West Rocks Main Beach, South West Rocks Back Beach, Laggers Point, Grassy Head, Scotts Head, Nambucca Heads, Nambucca Main Beach, Valla Beach, Wenonah Head, Hungry Head, North Beach Mylestom.
@@ -33,7 +34,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 - **Ballina to Byron:** South Ballina, Ballina North Wall, Lighthouse Beach, Shelly Beach, Sharpes Beach, Flat Rock, Skennars Head, Boulder Beach, Lennox Point, Lennox Head Main Beach, Broken Head, Byron Main Beach, Clarkes Beach, The Pass, Wategos, Belongil.
 - **Brunswick to Tweed Heads:** Brunswick Heads, South Golden Beach, Pottsville, Hastings Point, Bogangar, Norries Head, Cabarita Beach, Kingscliff, Dreamtime Beach, Fingal Head, Letitia Spit, Duranbah.
 
-More of the coast will be added over time. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
+The stretch between Port Stephens and Port Macquarie comes next, and more of the coast after that. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
 
 ## How do I choose which breaks I see?
 
