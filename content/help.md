@@ -20,8 +20,11 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-98 breaks on the NSW North Coast, from Port Macquarie to Tweed Heads, south to north:
+117 breaks on the NSW coast: Newcastle, Lake Macquarie and Port Stephens, and the North Coast from Port Macquarie to Tweed Heads. South to north:
 
+- **Lake Macquarie:** Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
+- **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
+- **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach.
 - **Port Macquarie to Point Plomer:** Lighthouse Beach, Shelly Beach, Nobbys Beach, Flynns Beach, Oxley Beach, Town Beach, North Breakwall, North Shore Beach, Queens Head, Point Plomer, Big Hill Point.
 - **Crescent Head and Hat Head:** Racecourse, Delicate Nobby, Goolawah, Crescent Head, Hungry Gate, Third Beach, Connors Beach, Hat Head.
 - **South West Rocks to Nambucca:** North Smoky, Gap Beach, Little Bay, South West Rocks Main Beach, South West Rocks Back Beach, Laggers Point, Grassy Head, Scotts Head, Nambucca Heads, Nambucca Main Beach, Valla Beach, Wenonah Head, Hungry Head, North Beach Mylestom.
@@ -53,7 +56,7 @@ That’s using the same day’s forecast and the measured wind, so days ahead wi
 The forecast source (ECMWF or GFS) supplies the wind and waves. The scoring model decides what those conditions mean at each break, so you can pick the one that suits how you surf:
 
 - **Everyday** scores the typical wave at each break. It suits surfers who want a wave every few minutes, and it is the fixed reference other models are measured against.
-- **Live-Buoy Sets** lets the sets decide on small days, less a charge for the wait between them, and corrects today’s swell to the nearest live wave buoy: Crowdy Head, Coffs Harbour, or Byron Bay. It suits surfers happy to sit and wait for a set. The buoy correction helps most on southerly swell days at sheltered breaks, and only changes the first day of the forecast.
+- **Live-Buoy Sets** lets the sets decide on small days, less a charge for the wait between them, and corrects today’s swell to the nearest live wave buoy: Sydney, Crowdy Head, Coffs Harbour, or Byron Bay. It suits surfers happy to sit and wait for a set. The buoy correction helps most on southerly swell days at sheltered breaks, and only changes the first day of the forecast.
 
 You can switch the model and the forecast source separately. The models keep improving: rated surfs logged on the beach are checked against every model, the models are refitted as the checks build up, and new ones are added as they’re tested. Telling Rob which combination matched the beach is the most useful thing you can do in the trial.
 
