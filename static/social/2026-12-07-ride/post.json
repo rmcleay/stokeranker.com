@@ -1,0 +1,67 @@
+{
+  "kind": "ride",
+  "media": "carousel",
+  "label": "Crescent Head",
+  "created": "2026-12-07T13:44+11:00",
+  "facts": {
+    "break": "Crescent Head",
+    "area": "Port Macquarie",
+    "when": "2026-12-07T15:00+11:00",
+    "when_loose": "Monday early afternoon",
+    "hand": "right",
+    "ride_m": 460,
+    "score": 91,
+    "set_face_m": 1.0,
+    "closes_out_mostly": false,
+    "runners_up": [
+      {
+        "break": "Big Hill Point",
+        "area": "Port Macquarie",
+        "ride_m": 480,
+        "hand": "right",
+        "when_loose": "Tuesday early afternoon",
+        "score": 77
+      },
+      {
+        "break": "Skennars Head",
+        "area": "Byron & Ballina",
+        "ride_m": 360,
+        "hand": "right",
+        "when_loose": "Tuesday early afternoon",
+        "score": 88
+      },
+      {
+        "break": "Scotts Head",
+        "area": "Nambucca & Scotts Head",
+        "ride_m": 340,
+        "hand": "right",
+        "when_loose": "Monday late afternoon",
+        "score": 84
+      }
+    ]
+  },
+  "caption_draft": "Best peel this week: Crescent Head 🌊\n\nRights peeling for up to ~460 m on Monday early afternoon (score 91, sets around 1.0 m).\n\nModelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙",
+  "caption": "Best peel this week: Crescent Head 🌊\n\nRights peeling for up to ~460 m on Monday early afternoon (score 91, sets around 1.0 m).\n\nAlso looking good across the carousel: Skennars Head (up to ~360 m, Tuesday early afternoon, score 88), Scotts Head (up to ~340 m, Monday late afternoon, score 84) and Big Hill Point (up to ~480 m, Tuesday early afternoon, score 77).\n\nFree, no ads. Link in bio 🤙\n\n#surfforecast #northcoastnsw #portmacquarie #crescenthead #stokeranker",
+  "caption_source": "gemini:gemini-4-hydrogen",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "portmacquarie",
+    "crescenthead",
+    "stokeranker"
+  ],
+  "images": [
+    {
+      "url": "https://stokeranker.com/social/2026-12-07-ride/1.jpg?v=265dda37",
+      "alt": "LiDAR peel map of Crescent Head for Monday 3pm: Original: sets about 1.0 m; rights peel for up to ~460 m."
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-07-ride/2.jpg?v=12e92d15",
+      "alt": "Top peeling breaks over the next 3 days: Crescent Head (91, up to ~460 m), Big Hill Point (77, up to ~480 m), Skennars Head (88, up to ~360 m), Scotts Head (84, up to ~340 m)"
+    },
+    {
+      "url": "https://stokeranker.com/social/2026-12-07-ride/3.jpg?v=74544c23",
+      "alt": "The StokeRanker app board ranking live breaks hour by hour."
+    }
+  ]
+}
