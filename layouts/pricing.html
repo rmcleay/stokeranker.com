@@ -1,0 +1,306 @@
+{{ define "main" }}
+<section class="hero hero-pricing">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Pricing &amp; Billing Model</p>
+      <h1>Free for your local. <span>Pro for the whole coast.</span></h1>
+      <p class="lede">No ads, no webcams, no dark patterns. Our founding coastline (Port Macquarie to Tweed Heads) stays free forever. Everywhere else gets a generous daily local tier free—and one simple Apple App Store subscription when you want coast-wide rankings, 7–10 day swells, and Private Secret Spots.</p>
+      <div class="actions">{{ partial "cta.html" . }}<a class="ghost" href="#how-it-works">See exact free rules ↓</a></div>
+    </div>
+    <aside class="billing-summary-card" aria-label="Billing at a glance">
+      <h2>Billing at a glance</h2>
+      <ul>
+        <li><span>Home Waters (Port Mac → Tweed)</span><strong>$0 forever</strong></li>
+        <li><span>Free elsewhere</span><strong>10 km + 2 stars · 72 h</strong></li>
+        <li><span>Home location changes</span><strong>Every 30 days (24 h grace)</strong></li>
+        <li><span>Starred break swaps</span><strong>Every 14 days</strong></li>
+        <li><span>Pro (USA)</span><strong>US$4.99/mo · US$39.99/yr</strong></li>
+        <li><span>Pro (Australia)</span><strong>A$7.99/mo · A$59.99/yr</strong></li>
+        <li><span>Checkout</span><strong>Apple App Store only</strong></li>
+        <li><span>Webcams &amp; ads</span><strong>Never</strong></li>
+      </ul>
+    </aside>
+  </div>
+  {{ partial "waves.html" . }}
+</section>
+
+<section class="section wrap">
+  <div class="section-heading centered">
+    <p class="eyebrow">Three clear tiers</p>
+    <h2>Pick what matches how you surf.</h2>
+    <p>Every tier runs the exact same SWAN seabed physics, peel-angle maps, and score-driver explanations—we never degrade forecast quality on the free tier.</p>
+  </div>
+
+  <div class="pricing-grid">
+    <article class="tier-card tier-home">
+      <span class="tier-badge"><span aria-hidden="true">★</span> Founding Region</span>
+      <h3>Home Waters</h3>
+      <p class="tier-region">Port Macquarie → Tweed Heads</p>
+      <div class="tier-price">
+        <span class="tier-amount">$0 forever</span>
+        <span class="tier-sub">Our home stretch—always unlocked</span>
+      </div>
+      <ul class="tier-list">
+        <li>All public breaks from Port Macquarie to Tweed Heads</li>
+        <li>Full 7-day forecast horizon</li>
+        <li>2D SWAN + LiDAR peel maps &amp; headland wind shadows</li>
+        <li>Full score-driver breakdown &amp; board weighting</li>
+        <li>Apple Watch surf tracking &amp; Scoreboard</li>
+      </ul>
+      <p class="tier-foot">Built and calibrated here since day one—free forever.</p>
+    </article>
+
+    <article class="tier-card tier-free">
+      <span class="tier-badge"><span aria-hidden="true">○</span> Local Daily Check</span>
+      <h3>Free</h3>
+      <p class="tier-region">SE QLD · Sydney &amp; South Coast · USA</p>
+      <div class="tier-price">
+        <span class="tier-amount">$0</span>
+        <span class="tier-sub">No ads · No credit card</span>
+      </div>
+      <ul class="tier-list">
+        <li class="is-cap"><strong>10 km Home Stretch</strong> around your chosen home break <em>(30-day change cooldown)</em></li>
+        <li class="is-cap"><strong>+ 2 Starred Breaks</strong> outside your 10 km stretch <em>(14-day swap cooldown; score hidden until starred)</em></li>
+        <li class="is-cap"><strong>72-hour forecast</strong> with full physics &amp; working</li>
+        <li>2D peel maps for your unlocked breaks</li>
+        <li>Apple Watch surf tracking included</li>
+      </ul>
+      <p class="tier-foot">Everything you need for a daily local surf check.</p>
+    </article>
+
+    <article class="tier-card tier-pro">
+      <span class="tier-badge"><span aria-hidden="true">◆</span> Full Coast &amp; Secret Spots</span>
+      <h3>StokeRanker Pro</h3>
+      <p class="tier-region">SE QLD · Sydney &amp; South Coast · USA</p>
+      <div class="tier-price">
+        <span class="tier-amount">US$4.99/mo</span>
+        <span class="tier-sub">or <strong>US$39.99/yr</strong> · Australia: <strong>A$7.99/mo</strong> or <strong>A$59.99/yr</strong></span>
+      </div>
+      <ul class="tier-list">
+        <li><strong>Unlimited coastal ranking:</strong> compare every break across SE QLD, Sydney, South Coast, and USA</li>
+        <li><strong>7–10 day forecast horizon:</strong> track groundswells and strike windows well ahead</li>
+        <li><strong>Private Secret Spots (up to 10 pins):</strong> drop your own pins inside any SWAN/LiDAR coverage area</li>
+        <li><strong>Plain-English privacy promise:</strong> <em>“Your secret spot will stay secret, forever. No sharing, no snooping.”</em></li>
+        <li>Simple Apple App Store subscription · cancel anytime</li>
+      </ul>
+      <p class="tier-foot">Saves ~33% on annual. Less than a third of Surfline Premium.</p>
+    </article>
+  </div>
+</section>
+
+<section id="how-it-works" class="section tint">
+  <div class="wrap">
+    <div class="section-heading centered">
+      <p class="eyebrow">How the free rules work</p>
+      <h2>Generous for locals. Un-gameable on road trips.</h2>
+      <p>The free tier is designed so you can genuinely check your home surf every morning—while making sure coast-wide trip hunting, long-range swell planning, and private Secret Spots sustainably fund the physics engine.</p>
+    </div>
+
+    <div class="mechanics-grid">
+      <article class="mech-card">
+        <span class="mech-num"><span class="mech-pill">Rule 1</span> Explicit Home Pick</span>
+        <h3>10 km Home Stretch (30-day cooldown)</h3>
+        <p>You explicitly pick your home break on the map—never silently locked while you’re at the airport or office. Made a mistake? Change it freely within 24 hours; after that, you can move it once every 30 days if you move suburbs.</p>
+      </article>
+      <article class="mech-card">
+        <span class="mech-num"><span class="mech-pill">Rule 2</span> Blind Star Picks</span>
+        <h3>+ 2 Starred Breaks (14-day cooldown)</h3>
+        <p>Add two favourite spots outside your 10 km circle (like a sheltered headland or weekend reef). Because you can’t see a break’s score until you star it, a 14-day swap cooldown stays flexible without letting anyone scan the whole coast.</p>
+      </article>
+      <article class="mech-card">
+        <span class="mech-num"><span class="mech-pill">Rule 3</span> Short Window Free</span>
+        <h3>72-hour forecast free · 7–10 days Pro</h3>
+        <p>Free covers the next 3 days with full seabed physics, peel angles, and score working so you can verify accuracy before ever spending a cent. Pro opens the full 7–10 day outlook for trip and work-week planning.</p>
+      </article>
+      <article class="mech-card">
+        <span class="mech-num"><span class="mech-pill">Rule 4</span> Native IAP Only</span>
+        <h3>One simple Apple subscription</h3>
+        <p>Subscribe in two taps through the Apple App Store (USD or AUD). Apple handles billing, local taxes/GST, renewals, and cancellation—no extra passwords, no web checkout hoops, no retention dark patterns.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-heading centered">
+    <p class="eyebrow">Regional breakdown</p>
+    <h2>Where it’s free forever, and where Pro applies.</h2>
+    <p>Every region uses the same high-resolution coastal bathymetry, SWAN wave modelling, and live buoy calibration.</p>
+  </div>
+  <div class="table-wrap">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th scope="col">Region</th>
+          <th scope="col">Coverage</th>
+          <th scope="col">Billing Model</th>
+          <th scope="col" class="col-pro">Pro Unlock</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Home Waters (Northern NSW)</th>
+          <td><strong>Port Macquarie → Tweed Heads</strong> (Coffs Coast, Byron, Ballina, Yamba, Crescent Head)</td>
+          <td><span class="cell-flag flag-yes">★ Free Forever ($0)</span></td>
+          <td>Already unlocked for everyone—full 7-day forecast, peel maps &amp; rankings.</td>
+        </tr>
+        <tr>
+          <th scope="row">South East Queensland</th>
+          <td>Gold Coast, Stradbroke, Sunshine Coast → Agnes Water <em>(rolling out)</em></td>
+          <td><span class="cell-flag flag-cap">◐ Freemium</span> (10 km + 2 stars · 72 h free)</td>
+          <td>Full SE QLD coast ranking, 7–10 day horizon, up to 10 Private Secret Spots.</td>
+        </tr>
+        <tr>
+          <th scope="row">Sydney, Hunter &amp; South Coast NSW</th>
+          <td>Newcastle, Central Coast, Sydney, Illawarra → Cape Howe</td>
+          <td><span class="cell-flag flag-cap">◐ Freemium</span> (10 km + 2 stars · 72 h free)</td>
+          <td>Full coast ranking (dodge the Sydney crowd), 7–10 day horizon, up to 10 Private Secret Spots.</td>
+        </tr>
+        <tr>
+          <th scope="row">United States</th>
+          <td>California (San Diego → Oregon border, 1 m seabed + Scripps CDIP MOP; expanding)</td>
+          <td><span class="cell-flag flag-cap">◐ Freemium</span> (10 km + 2 stars · 72 h free)</td>
+          <td>Full statewide ranking, 10-day Pacific swell horizon, up to 10 Private Secret Spots.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap">
+    <div class="section-heading centered">
+      <p class="eyebrow">Feature matrix</p>
+      <h2>Side-by-side comparison.</h2>
+      <p>Clear symbols and labels—never encoded as red vs. green.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th scope="col">Capability</th>
+            <th scope="col">Home Waters (Port Mac → Tweed)</th>
+            <th scope="col">Free (Elsewhere)</th>
+            <th scope="col" class="col-pro">StokeRanker Pro</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Price</th>
+            <td><strong>$0 forever</strong></td>
+            <td><strong>$0</strong></td>
+            <td><strong>US$4.99/mo · US$39.99/yr</strong><br>A$7.99/mo · A$59.99/yr</td>
+          </tr>
+          <tr>
+            <th scope="row">Breaks &amp; coastal ranking radius</th>
+            <td><span class="cell-flag flag-yes">✓ All Home Waters breaks</span></td>
+            <td><span class="cell-flag flag-cap">◐ 10 km Home Stretch + 2 starred</span></td>
+            <td><span class="cell-flag flag-yes">✓ Unlimited (all regions)</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Forecast horizon</th>
+            <td><span class="cell-flag flag-yes">✓ 7 days</span></td>
+            <td><span class="cell-flag flag-cap">◐ 72 hours (3 days)</span></td>
+            <td><span class="cell-flag flag-yes">✓ 7–10 days</span></td>
+          </tr>
+          <tr>
+            <th scope="row">SWAN refraction &amp; 2D peel maps</th>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included (unlocked breaks)</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included everywhere</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Score-driver working &amp; board matching</th>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Private Custom “Secret Spots”</th>
+            <td><span class="cell-flag flag-no">— Pro feature</span></td>
+            <td><span class="cell-flag flag-no">— Pro feature</span></td>
+            <td><span class="cell-flag flag-yes">✓ Up to 10 private pins</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Apple Watch surf tracking &amp; Scoreboard</th>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+            <td><span class="cell-flag flag-yes">✓ Included</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Webcams &amp; ads</th>
+            <td><span class="cell-flag flag-yes">✓ Zero, ever</span></td>
+            <td><span class="cell-flag flag-yes">✓ Zero, ever</span></td>
+            <td><span class="cell-flag flag-yes">✓ Zero, ever</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-heading centered">
+    <p class="eyebrow">How it plays out</p>
+    <h2>Three real-world surfer scenarios.</h2>
+    <p>See exactly what each surfer gets—and when Pro naturally becomes worth it.</p>
+  </div>
+  <div class="scenario-grid">
+    <article class="scenario-card">
+      <p class="eyebrow">Scenario 1 · Coffs Coast local</p>
+      <h3>Surfs between Port Macquarie and Byron</h3>
+      <p>Opens the app every morning to compare Emerald, Mullaway, Park Beach, and Crescent Head across the full 7-day forecast with 2D peel maps and Apple Watch tracking.</p>
+      <div class="scenario-verdict">Pays: $0 forever (Home Waters)</div>
+    </article>
+    <article class="scenario-card">
+      <p class="eyebrow">Scenario 2 · Sydney daily dawn patroller</p>
+      <h3>Lives in Manly, surfs before work</h3>
+      <p>Sets Manly as their Home Location—unlocking every break within 10 km (Freshwater to Curl Curl)—and stars Narrabeen plus Maroubra for big south swells. Checks the 72-hour physics forecast every evening for free.</p>
+      <div class="scenario-verdict">Pays: $0 (upgrades to Pro only when planning trips or chasing 7–10 day swells)</div>
+    </article>
+    <article class="scenario-card">
+      <p class="eyebrow">Scenario 3 · California or SE QLD swell hunter</p>
+      <h3>Chases windows up &amp; down the coast</h3>
+      <p>Compares San Diego → Orange County → Ventura 9 days out to pick the cleanest headland on a long-period Pacific swell, and drops 4 private pins on quiet reefs that aren’t on any webcam site.</p>
+      <div class="scenario-verdict">Pays: US$39.99/yr (or A$59.99/yr) via App Store</div>
+    </article>
+  </div>
+</section>
+
+<section class="section tint">
+  <div class="wrap">
+    <div class="section-heading centered">
+      <p class="eyebrow">Common questions</p>
+      <h2>Billing, cooldowns &amp; privacy FAQ.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Why is Port Macquarie to Tweed Heads free forever?</summary>
+        <p>StokeRanker started on the Coffs Coast as an independent project calibrated against local surfs between Port Macquarie and Tweed Heads. Keeping our Home Waters free forever is a thank-you to the community where the model was built and tested—not a temporary promo.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Why don’t you have webcams?</summary>
+        <p>Because picking a break with a webcam means picking a break to be snaked. Webcams cost a fortune to run (which is why big apps charge US$120–$150/yr) and broadcast every clean window to thousands of phones at once. We put 100% of our effort into seabed physics, peel angles, and headland wind shadowing instead.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What if I accidentally set my 10 km Home Location while at work or on holiday?</summary>
+        <p>You always choose your Home Location explicitly on the map—we never silently lock your GPS on first open. If you still pick the wrong spot, you have a 24-hour grace period to fix it immediately. After that, you can move it once every 30 days (so moving house is never an issue).</p>
+      </details>
+      <details class="faq-item">
+        <summary>Why do the 2 starred breaks have a 14-day cooldown?</summary>
+        <p>Because free users can’t see a break’s forecast score until they star it, a 14-day cooldown lets you pick two regular backup spots (and swap them if you picked a dud) without letting someone rapidly cycle through every break on the coast on a weekend road trip.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are my Private Secret Spots actually kept secret?</summary>
+        <p>Yes: “Your secret spot will stay secret, forever. No sharing, no snooping.” Private pins are strictly isolated to your account, never included in public break lists, analytics, social posts, or model replays, and permanently deleted the moment you remove them.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How does billing work, and how do I cancel?</summary>
+        <p>Everything runs through native Apple App Store subscriptions (monthly or annual, automatically priced in USD or AUD with local tax/GST handled by Apple). There’s no separate billing portal or awkward cancellation flow—cancel anytime in two taps in iOS Settings → Apple Account → Subscriptions.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+{{ partial "access.html" . }}
+{{ end }}

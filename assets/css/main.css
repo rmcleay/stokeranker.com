@@ -252,3 +252,128 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .medal-row img{display:block;width:clamp(64px,14vw,96px);height:auto;filter:drop-shadow(0 10px 14px #021b2f33)}
 .medal-row li:nth-child(odd){transform:rotate(-6deg)}.medal-row li:nth-child(even){transform:translateY(-8px) rotate(5deg)}
 @media (prefers-reduced-motion:no-preference){.medal-row li{transition:transform .2s ease}.medal-row li:hover{transform:translateY(-12px) rotate(0)}}
+
+/* Commercialisation preview: anti-webcam manifesto, pricing tiers, billing mechanics, secret spots, boards & FAQ. */
+:root{--amber:#e69f00;--purple:#cc79a7}
+.preview-banner{background:var(--sun);color:var(--abyss);font-size:var(--fs-sm);font-weight:700;padding:10px 0;border-bottom:1px solid #d9cc26}
+.preview-banner .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.preview-banner a{color:var(--abyss);font-weight:800}
+
+/* Anti-webcam band */
+.manifesto-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:start;padding-block:88px}
+.manifesto-quote{margin:0 0 1.5rem;padding:20px 24px;border-left:5px solid var(--sun);background:#ffffff10;border-radius:0 16px 16px 0;font-size:clamp(1.2rem,2.1vw,1.5rem);font-weight:750;line-height:1.35;color:#fff}
+.contrast-stack{display:grid;gap:14px}
+.contrast-card{padding:20px 22px;border-radius:18px;background:#ffffff0d;border:1px solid #ffffff24}
+.contrast-card.featured{background:#0b4a78;border:2px solid var(--sky);box-shadow:0 18px 40px -20px #000a}
+.contrast-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:.45rem}
+.contrast-tag{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem;color:#fff}
+.contrast-price{font-size:var(--fs-xs);font-weight:750;letter-spacing:.04em;padding:.25rem .7rem;border-radius:999px;background:#ffffff1c;color:#e6f1f8;white-space:nowrap}
+.contrast-card.featured .contrast-price{background:var(--sun);color:var(--abyss)}
+.contrast-card p{margin:0;font-size:var(--fs-sm);color:#cfe1ec}
+.shape-badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:.8rem;font-weight:900;flex:none}
+.shape-muted{background:#ffffff24;color:#d6e6f0}
+.shape-amber{background:var(--amber);color:var(--abyss)}
+.shape-sky{background:var(--sky);color:var(--abyss)}
+.shape-blue{background:var(--blue);color:#fff}
+.shape-sun{background:var(--sun);color:var(--abyss)}
+
+/* Pricing 3-column grid */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.tier-card{display:flex;flex-direction:column;padding:32px 28px 28px;border-radius:24px;background:#fff;border:1.5px solid var(--line);box-shadow:0 20px 44px -30px #021b2f59;position:relative}
+.tier-card.tier-home{border-color:var(--sky);background:linear-gradient(180deg,#f2f9fe 0%,#fff 32%)}
+.tier-card.tier-pro{background:radial-gradient(600px 360px at 100% 0%,#0e5c96,transparent 65%),linear-gradient(160deg,var(--abyss),var(--navy));color:#fff;border:2px solid var(--sky);box-shadow:0 28px 60px -24px #021b2f99}
+.tier-badge{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:.35rem .85rem;border-radius:999px;font-size:var(--fs-xs);font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.1rem}
+.tier-home .tier-badge{background:var(--foam);color:var(--blue)}
+.tier-free .tier-badge{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.tier-pro .tier-badge{background:var(--sun);color:var(--abyss)}
+.tier-card h3{font-size:1.5rem;margin-bottom:.35rem}
+.tier-region{font-size:var(--fs-sm);font-weight:650;color:var(--blue);margin-bottom:1.2rem}
+.tier-pro .tier-region{color:var(--sky)}
+.tier-price{padding:16px 0;margin-bottom:1.2rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tier-pro .tier-price{border-color:#ffffff24}
+.tier-amount{display:block;font-size:clamp(2rem,3.4vw,2.6rem);font-weight:850;letter-spacing:-.04em;line-height:1.05}
+.tier-sub{display:block;margin-top:.35rem;font-size:var(--fs-sm);color:var(--muted)}
+.tier-pro .tier-sub{color:#b9d2e1}
+.tier-list{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;gap:11px;flex:1}
+.tier-list li{position:relative;padding-left:1.85rem;font-size:var(--fs-md);color:var(--ink);line-height:1.5}
+.tier-pro .tier-list li{color:#e6f1f8}
+.tier-list li::before{content:"✓";position:absolute;left:0;top:.1rem;width:1.25rem;height:1.25rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:900;background:var(--foam);color:var(--blue)}
+.tier-pro .tier-list li::before{background:var(--sky);color:var(--abyss)}
+.tier-list li.is-cap::before{content:"◐";background:#fff3cf;color:#7a5200}
+.tier-foot{font-size:var(--fs-xs);color:var(--muted);padding-top:14px;border-top:1px solid var(--line);margin:0}
+.tier-pro .tier-foot{color:#b9d2e1;border-color:#ffffff24}
+
+/* Billing mechanics walkthrough */
+.mechanics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.mech-card{padding:24px 22px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -24px #021b2f4d}
+.mech-num{display:inline-flex;align-items:center;gap:8px;font-size:var(--fs-xs);font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:.75rem}
+.mech-pill{display:inline-block;padding:.2rem .6rem;border-radius:999px;background:var(--foam);color:var(--blue);font-size:var(--fs-xs);font-weight:800}
+.mech-card h3{font-size:1.12rem;margin-bottom:.5rem}
+.mech-card p{margin:0;font-size:var(--fs-sm);color:var(--muted)}
+
+/* Secret spot promise */
+.promise-box{margin:1.4rem 0;padding:24px 26px;border-radius:20px;background:var(--abyss);color:#fff;border-left:6px solid var(--sun);box-shadow:0 20px 40px -24px #021b2f80}
+.promise-box p{margin:0;font-size:clamp(1.15rem,2vw,1.38rem);font-weight:800;letter-spacing:-.02em;line-height:1.35;color:#fff}
+.promise-box small{display:block;margin-top:.55rem;font-size:var(--fs-sm);font-weight:500;color:#cfe1ec}
+.secret-map-wrap{position:relative}
+.pin-overlay{position:absolute;top:18px;left:18px;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--abyss);color:#fff;font-size:var(--fs-xs);font-weight:750;border:2px solid var(--sun);box-shadow:0 12px 24px -8px #0009}
+.pin-dot{width:10px;height:10px;border-radius:50%;background:var(--sun)}
+
+/* Board quiver & peel angle cards */
+.board-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.board-card{padding:24px 22px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 32px -26px #021b2f59}
+.board-card h3{font-size:1.15rem;margin-bottom:.35rem}
+.board-meta{font-size:var(--fs-xs);font-weight:750;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.75rem}
+.board-card p{font-size:var(--fs-sm);color:var(--muted);margin-bottom:1rem}
+.peel-bar{height:10px;border-radius:999px;background:var(--foam);overflow:hidden;margin-bottom:.45rem}
+.peel-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--sky))}
+.peel-label{display:flex;justify-content:space-between;font-size:var(--fs-xs);color:var(--muted);font-weight:650}
+
+/* Tables on /pricing/ */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:20px;border:1px solid var(--line);box-shadow:0 16px 36px -28px #021b2f4d}
+.compare-table{width:100%;border-collapse:collapse;font-size:var(--fs-md);text-align:left}
+.compare-table th,.compare-table td{padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+.compare-table thead th{background:var(--abyss);color:#fff;font-weight:750;font-size:var(--fs-sm);letter-spacing:.02em}
+.compare-table thead th.col-pro{background:#0b4a78;color:var(--sun)}
+.compare-table tbody tr:last-child td,.compare-table tbody tr:last-child th{border-bottom:0}
+.compare-table tbody th{font-weight:700;color:var(--ink);width:28%}
+.compare-table td{color:var(--muted)}
+.compare-table td strong{color:var(--ink)}
+.cell-flag{display:inline-flex;align-items:center;gap:6px;font-weight:750;color:var(--ink)}
+.flag-yes{color:var(--blue)}.flag-cap{color:#7a5200}.flag-no{color:#6f8fa4}
+
+/* Scenarios */
+.scenario-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.scenario-card{padding:28px 26px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 36px -28px #021b2f59;display:flex;flex-direction:column}
+.scenario-card .eyebrow{margin-bottom:.6rem}
+.scenario-card h3{margin-bottom:.6rem}
+.scenario-card p{font-size:var(--fs-md);color:var(--muted);flex:1}
+.scenario-verdict{margin-top:1rem;padding:12px 14px;border-radius:14px;background:var(--tint);font-size:var(--fs-sm);font-weight:700;color:var(--ink)}
+
+/* Zero-JS FAQ accordion */
+.faq-list{max-width:860px;margin-inline:auto;display:grid;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:18px;padding:0 24px;box-shadow:0 12px 28px -24px #021b2f4d}
+.faq-item summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:750;font-size:1.08rem;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.35rem;font-weight:700;color:var(--blue);line-height:1;flex:none}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{padding:0 0 20px;margin:0;color:var(--muted);font-size:var(--fs-md)}
+
+/* Hero pricing subpage */
+.hero-pricing .hero-grid{grid-template-columns:1.25fr .75fr;padding-block:64px 136px}
+.hero-pricing h1{max-width:14ch;font-size:clamp(2.8rem,5.4vw,4.5rem)}
+.billing-summary-card{padding:28px;border-radius:22px;background:#ffffff10;border:1.5px solid #ffffff2b;backdrop-filter:blur(6px)}
+.billing-summary-card h2{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:1rem;color:#fff}
+.billing-summary-card ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.billing-summary-card li{display:flex;justify-content:space-between;gap:12px;font-size:var(--fs-sm);padding-bottom:10px;border-bottom:1px solid #ffffff1c;color:#cfe1ec}
+.billing-summary-card li:last-child{border-bottom:0;padding-bottom:0}
+.billing-summary-card strong{color:#fff;text-align:right}
+
+@media(max-width:1000px){
+  .manifesto-grid,.hero-pricing .hero-grid,.pricing-grid,.scenario-grid{grid-template-columns:1fr}
+  .mechanics-grid,.board-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  .mechanics-grid,.board-grid{grid-template-columns:1fr}
+  .manifesto-grid{padding-block:64px}
+}
