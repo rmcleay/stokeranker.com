@@ -1,14 +1,14 @@
 +++
 title = 'Privacy policy'
 description = 'How StokeRanker handles information in the app, the web app, and this website.'
-effective = '3 December 2026'
+effective = '9 December 2026'
 +++
 
 StokeRanker is an independent, non-commercial surf forecasting project run by Robert (Rob) McLeay (“we” below). This policy covers the iPhone and iPad app, the Apple Watch app, the StokeRanker web app, and stokeranker.com. Privacy questions: [privacy@stokeranker.com](mailto:privacy@stokeranker.com).
 
 ## In short
 
-- No accounts, no advertising, no analytics tied to you, and no tracking across apps or websites.
+- No accounts, no advertising, and no third-party analytics in the iPhone, iPad, Watch, or web app. This website (stokeranker.com) uses Google Tag Manager and Google Analytics to measure visits.
 - The app and the web app send us an anonymous count once a day: a random ID they made for themselves, the breaks you follow, and which break forecasts you opened. It tells us how many people use StokeRanker and which wave maps to draw ahead of time.
 - Reading forecasts in the app doesn't ask for your photos, camera, or contacts, and sends nothing that identifies you. It asks for your location only if you choose to use it to pick your area, and that stays on your device.
 - Recorded and imported surfs, tracks, rides, and journal entries sync through your private iCloud. Workouts go to Apple Health only if you allow it. Tracks and motion logs are never sent to our server; shared waves ratings are described below.
@@ -80,7 +80,7 @@ If you email us, we receive your address and whatever you write, and use them to
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight as described above. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
 
 ## Keeping and deleting information
 
@@ -90,7 +90,7 @@ Shared ratings are deidentified: we do not know which ratings belong to you, so 
 
 ## This website
 
-stokeranker.com uses no cookies, analytics, external fonts, or third-party scripts. The hosting may keep standard access logs, including IP addresses and pages requested, for delivery and security. Email links only open your email app.
+stokeranker.com uses Google Tag Manager and Google Analytics to measure visits, page views, and how people find the site. Google Analytics uses cookies and sends browser and usage information (such as pages visited, referrer, and approximate region) to Google under [Google’s privacy policy](https://policies.google.com/privacy). You can block or clear these cookies in your browser or use [Google’s opt-out browser add-on](https://tools.google.com/dlpage/gaoptout). The iPhone, iPad, Watch, and web apps do not use Google Analytics or Google Tag Manager. The hosting may also keep standard access logs, including IP addresses and pages requested, for delivery and security. Email links only open your email app.
 
 ## Children
 

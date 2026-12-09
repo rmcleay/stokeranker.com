@@ -3,9 +3,11 @@ languageCode = 'en-AU'
 title = 'StokeRanker'
 disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
+enableGitInfo = true
 [params]
   description = 'No webcams. Pure seabed physics. StokeRanker uses SWAN wave modelling, LiDAR bathymetry, peel angles, and headland wind shadows to rank where to surf and why. Free forever for locals from Port Macquarie to Evans Head; generous free local tier + Pro everywhere else.'
   contact = 'hello@stokeranker.com'
+  gtmID = 'GTM-PZXJN5QF'
   appStore = 'https://apps.apple.com/au/app/stokeranker/id6831031645'
   testflight = 'https://testflight.apple.com/join/22wk1tsR'
   webApp = 'https://beta.stokeranker.com/'
