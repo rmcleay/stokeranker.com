@@ -277,13 +277,9 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .shape-blue{background:var(--blue);color:#fff}
 .shape-sun{background:var(--sun);color:var(--abyss)}
 
-/* Pricing 2-column grid + Home Waters callout bar */
-.pricing-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:920px;margin-inline:auto;align-items:stretch}
-.home-waters-bar{max-width:920px;margin:22px auto 0;padding:22px 26px;border-radius:20px;background:linear-gradient(90deg,#edf7fe,#fff);border:1.5px solid var(--sky);display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 16px 34px -26px #021b2f4d}
-.home-waters-bar h3{font-size:1.12rem;margin:0 0 .25rem;color:var(--ink)}
-.home-waters-bar p{margin:0;font-size:var(--fs-sm);color:var(--muted)}
-.home-waters-pill{flex:none;display:inline-flex;align-items:center;gap:8px;padding:.45rem .95rem;border-radius:999px;background:var(--foam);color:var(--blue);font-size:var(--fs-xs);font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
-.rules-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin-inline:auto}
+/* Pricing 3-column grid (Free · Home Waters Locals · Pro) */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.rules-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1040px;margin-inline:auto}
 .hero-pricing-simple{padding-block:72px 136px;text-align:center}
 .hero-pricing-simple h1{max-width:16ch;margin-inline:auto;font-size:clamp(2.8rem,5.4vw,4.5rem)}
 .hero-pricing-simple .lede{margin-inline:auto;max-width:54ch}
