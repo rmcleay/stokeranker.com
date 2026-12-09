@@ -99,3 +99,5 @@ These steps remove the copies you control; they do not erase previously shared r
 ## Contact
 
 For bugs, access, questions, or suggestions: [hello@stokeranker.com](mailto:hello@stokeranker.com). Include your device, app version if known, and what you were doing when something went wrong. If Rob sent you a personal web link, please don’t share it.
+
+Follow updates on Instagram ([@stokeranker](https://www.instagram.com/stokeranker/)) and [Facebook](https://www.facebook.com/profile.php?id=61597273801080).

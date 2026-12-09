@@ -154,12 +154,16 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .access-panel .actions{margin:0 0 20px}
 .small-note{font-size:var(--fs-sm);line-height:1.7;color:var(--muted)}
 .access-panel .small-note{color:#b9d2e1;margin-bottom:12px}
+.access-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:var(--fs-md)}
+.access-links span{color:#6f8fa4}
+.social-link{display:inline-flex;align-items:center;gap:6px}
+.social-link svg{flex:none}
 
 /* Footer */
 .site-footer{background:var(--abyss);color:#b9d2e1;padding-block:34px}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .footer-inner p{margin:0;font-size:var(--fs-xs)}
-.footer-inner nav{gap:12px;align-items:center}.footer-inner nav a{font-size:var(--fs-xs);color:#d6e6f0}.footer-inner nav span{font-size:var(--fs-xs);color:#6f8fa4}
+.footer-inner nav{gap:12px;align-items:center}.footer-inner nav a{font-size:var(--fs-xs);color:#d6e6f0}.footer-inner nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:2px}.footer-inner nav span{font-size:var(--fs-xs);color:#6f8fa4}
 .footer-inner p a{color:#d6e6f0;text-decoration:underline;text-underline-offset:2px}
 
 /* Text pages */

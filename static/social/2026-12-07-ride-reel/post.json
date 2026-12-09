@@ -1,0 +1,56 @@
+{
+  "kind": "ride",
+  "media": "reel",
+  "label": "Crescent Head (Reel)",
+  "created": "2026-12-07T13:47+11:00",
+  "facts": {
+    "break": "Crescent Head",
+    "area": "Port Macquarie",
+    "when": "2026-12-07T15:00+11:00",
+    "when_loose": "Monday early afternoon",
+    "hand": "right",
+    "ride_m": 460,
+    "score": 91,
+    "set_face_m": 1.0,
+    "closes_out_mostly": false,
+    "runners_up": [
+      {
+        "break": "Big Hill Point",
+        "area": "Port Macquarie",
+        "ride_m": 480,
+        "hand": "right",
+        "when_loose": "Tuesday early afternoon",
+        "score": 77
+      },
+      {
+        "break": "Skennars Head",
+        "area": "Byron & Ballina",
+        "ride_m": 360,
+        "hand": "right",
+        "when_loose": "Tuesday early afternoon",
+        "score": 88
+      },
+      {
+        "break": "Scotts Head",
+        "area": "Nambucca & Scotts Head",
+        "ride_m": 340,
+        "hand": "right",
+        "when_loose": "Monday late afternoon",
+        "score": 84
+      }
+    ]
+  },
+  "caption_draft": "Best peel this week: Crescent Head 🌊\n\nRights peeling for up to ~460 m on Monday early afternoon (score 91, sets around 1.0 m).\n\nModelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙",
+  "caption": "Best peel this week: Crescent Head 🌊\n\nRights peeling for up to ~460 m on Monday early afternoon (score 91, sets around 1.0 m).\n\nModelled from the LiDAR seabed: blue peels, orange closes out.\n\nFree, no ads. Link in bio 🤙\n\n#surfforecast #northcoastnsw #portmacquarie #crescenthead #stokeranker",
+  "caption_source": "gemini:gemini-4-hydrogen",
+  "hashtags": [
+    "surfforecast",
+    "northcoastnsw",
+    "portmacquarie",
+    "crescenthead",
+    "stokeranker"
+  ],
+  "video": {
+    "url": "https://stokeranker.com/social/2026-12-07-ride-reel/reel.mp4?v=b40c37cd"
+  }
+}

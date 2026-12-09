@@ -15,7 +15,7 @@ The publish directory is `public/`; deploy that directory rather than the reposi
 
 ## Editing
 
-- `hugo.toml`: canonical URL, contact address, and the App Store, TestFlight and web app links.
+- `hugo.toml`: canonical URL, contact address, and the App Store, TestFlight, web app, Instagram, and Facebook links.
 - `layouts/home.html`: landing-page copy and screenshot descriptions.
 - `layouts/surfs.html` and `content/surfs.md`: the Surf tracking page (Apple Watch recording, Surfs tab and Scoreboard).
 - `layouts/_partials/device.html`: framed device pictures from `assets/images/devices/<name>.png`, resized to WebP at 1x and 2x by Hugo. `access.html` is the shared access panel; `waves.html` the hero's wave edge.
