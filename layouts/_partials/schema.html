@@ -1,0 +1,51 @@
+{{- $siteURL := site.BaseURL -}}
+{{- $logoURL := "favicon.png" | absURL -}}
+{{- $imageURL := "images/stokeranker.webp" | absURL -}}
+{{- $graph := slice
+  (dict
+    "@type" "WebSite"
+    "@id" (printf "%s#website" $siteURL)
+    "url" $siteURL
+    "name" site.Title
+    "description" site.Params.description
+    "inLanguage" site.LanguageCode
+    "publisher" (dict "@id" (printf "%s#organization" $siteURL))
+  )
+  (dict
+    "@type" "Organization"
+    "@id" (printf "%s#organization" $siteURL)
+    "name" site.Title
+    "url" $siteURL
+    "logo" $logoURL
+    "email" (printf "mailto:%s" site.Params.contact)
+    "founder" (dict
+      "@type" "Person"
+      "name" "Robert McLeay"
+      "url" "https://fearthecow.net/"
+    )
+    "sameAs" (slice
+      site.Params.appStore
+      site.Params.instagram
+      site.Params.facebook
+    )
+  )
+  (dict
+    "@type" "SoftwareApplication"
+    "@id" (printf "%s#app" $siteURL)
+    "name" site.Title
+    "applicationCategory" "WeatherApplication"
+    "operatingSystem" "iOS, iPadOS, watchOS, Web"
+    "url" $siteURL
+    "downloadUrl" site.Params.appStore
+    "image" $imageURL
+    "description" site.Params.description
+    "author" (dict "@id" (printf "%s#organization" $siteURL))
+    "offers" (dict
+      "@type" "Offer"
+      "price" "0"
+      "priceCurrency" "AUD"
+    )
+  )
+-}}
+{{- $schema := dict "@context" "https://schema.org" "@graph" $graph -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
