@@ -6,9 +6,9 @@ description = 'How to try StokeRanker, use the forecasts, and get in touch.'
 ## How do I get access?
 
 - **iPhone, iPad, and Apple Watch:** download [StokeRanker from the App Store](https://apps.apple.com/au/app/stokeranker/id6831031645) on your iPhone or iPad. The Watch app comes with it.
-- **Any browser:** open the web app at [beta.stokeranker.com](https://beta.stokeranker.com/).
+- **Any browser:** open the web app at [app.stokeranker.com](https://app.stokeranker.com/).
 
-No account or sign-up is needed. Want new features before they reach the App Store? Join the [TestFlight beta](https://testflight.apple.com/join/22wk1tsR). Questions? Email [hello@stokeranker.com](mailto:hello@stokeranker.com).
+No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto:hello@stokeranker.com).
 
 ## Is it free?
 

@@ -74,13 +74,13 @@ You can read forecasts without sending anything, decline location and camera per
 
 We use feedback, spot checks, and photos only to check the forecasts, measure where waves break, and improve the models.
 
-## Email and TestFlight
+## Email
 
-If you email us, we receive your address and whatever you write, and use them to reply, arrange access, and handle requests. If you ask to test the app, we use your email address to invite you through Apple’s TestFlight, which Apple runs under [its TestFlight terms](https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html) and [privacy policy](https://www.apple.com/legal/privacy/).
+If you email us, we receive your address and whatever you write, and use them to reply, arrange access, and handle requests.
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, and Health as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
 
 ## Keeping and deleting information
 

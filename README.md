@@ -15,7 +15,7 @@ The publish directory is `public/`; deploy that directory rather than the reposi
 
 ## Editing
 
-- `hugo.toml`: canonical URL, contact address, Google Tag Manager ID (`gtmID`), and the App Store, TestFlight, web app, Instagram, and Facebook links.
+- `hugo.toml`: canonical URL, contact address, Google Tag Manager ID (`gtmID`), and the App Store, web app, Instagram, and Facebook links.
 - `layouts/home.html`: landing-page copy and screenshot descriptions.
 - `layouts/surfs.html` and `content/surfs.md`: the Surf tracking page (Apple Watch recording, Surfs tab and Scoreboard).
 - `layouts/_partials/device.html`: framed device pictures from `assets/images/devices/<name>.png`, resized to WebP at 1x and 2x by Hugo. `access.html` is the shared access panel; `waves.html` the hero's wave edge.
@@ -23,7 +23,7 @@ The publish directory is `public/`; deploy that directory rather than the reposi
 - `assets/css/main.css`: responsive styles, bundled and fingerprinted by Hugo.
 - `assets/images/devices/`: app screenshots framed in Apple's simulator device artwork (iPhone 18 Pro, iPad Air 13-inch, Apple Watch Ultra). Made with `scripts/frame-screenshot.swift` in the stokeranker-ios repo from simulator captures of the app's synthetic journal (`STOKERANKER_TEST_JOURNAL=synthetic`, `STOKERANKER_TEST_JOURNAL_AS_WATCH=1`) and the Watch demo (`-demo lastwave -demoBreak "Emerald Beach"`), so no personal data is shown. `static/images/`: branding.
 
-No third-party fonts or app tracking are used by this public site; Google Tag Manager (`gtmID` in `hugo.toml`) loads Google Analytics for website visit metrics. Access CTAs are Apple’s official “Download on the App Store” badge (`static/images/download-on-the-app-store.svg`, black, from Apple’s marketing toolbox; use it unaltered) and the web app link (`appStore` and `webApp` in `hugo.toml`); Help also links the TestFlight beta (`testflight`). Spot-check invite links are still never published.
+No third-party fonts or app tracking are used by this public site; Google Tag Manager (`gtmID` in `hugo.toml`) loads Google Analytics for website visit metrics. Access CTAs are Apple’s official “Download on the App Store” badge (`static/images/download-on-the-app-store.svg`, black, from Apple’s marketing toolbox; use it unaltered) and the web app link (`appStore` and `webApp` in `hugo.toml`). Spot-check invite links are still never published.
 
 ## Publishing
 
