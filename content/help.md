@@ -22,6 +22,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 144 breaks on the NSW coast, from Lake Macquarie to Tweed Heads. South to north:
 
+- **Coming soon: Catherine Hill Bay to Cronulla**, including Terrigal, Manly and Bondi.
 - **Lake Macquarie:** Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
 - **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
 - **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach, Hawks Nest (Bennetts Beach).
