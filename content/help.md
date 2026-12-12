@@ -20,12 +20,14 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-117 breaks on the NSW coast: Newcastle, Lake Macquarie and Port Stephens, and the North Coast from Port Macquarie to Tweed Heads. South to north:
+144 breaks on the NSW coast, from Lake Macquarie to Tweed Heads. South to north:
 
 - **Lake Macquarie:** Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
 - **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
-- **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach.
-- **Coming soon: Port Stephens to Port Macquarie.** Seal Rocks, Pacific Palms, Forster, Old Bar, Diamond Head and Lake Cathie are being modelled now.
+- **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach, Hawks Nest (Bennetts Beach).
+- **Seal Rocks to Forster:** Treachery, Boat Beach (Seal Rocks), Number One Beach (Seal Rocks), Sandbar, Blueys Beach, Boomerang Beach, Elizabeth Beach, Shelly Beach (Pacific Palms), Burgess Beach, One Mile Beach (Forster), Forster Main Beach, Tuncurry breakwall.
+- **Old Bar and the Manning:** Black Head, Diamond Beach, Saltwater Point, Wallabi Point, Old Bar, Manning Point, Harrington (Manning breakwall).
+- **Crowdy Head to Lake Cathie:** Crowdy Head, Crowdy Beach, Kylie’s Beach, Diamond Head, North Haven (Camden Haven wall), Grants Head, Lake Cathie.
 - **Port Macquarie to Point Plomer:** Lighthouse Beach, Shelly Beach, Nobbys Beach, Flynns Beach, Oxley Beach, Town Beach, North Breakwall, North Shore Beach, Queens Head, Point Plomer, Big Hill Point.
 - **Crescent Head and Hat Head:** Racecourse, Delicate Nobby, Goolawah, Crescent Head, Hungry Gate, Third Beach, Connors Beach, Hat Head.
 - **South West Rocks to Nambucca:** North Smoky, Gap Beach, Little Bay, South West Rocks Main Beach, South West Rocks Back Beach, Laggers Point, Grassy Head, Scotts Head, Nambucca Heads, Nambucca Main Beach, Valla Beach, Wenonah Head, Hungry Head, North Beach Mylestom.
@@ -34,7 +36,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 - **Ballina to Byron:** South Ballina, Ballina North Wall, Lighthouse Beach, Shelly Beach, Sharpes Beach, Flat Rock, Skennars Head, Boulder Beach, Lennox Point, Lennox Head Main Beach, Broken Head, Byron Main Beach, Clarkes Beach, The Pass, Wategos, Belongil.
 - **Brunswick to Tweed Heads:** Brunswick Heads, South Golden Beach, Pottsville, Hastings Point, Bogangar, Norries Head, Cabarita Beach, Kingscliff, Dreamtime Beach, Fingal Head, Letitia Spit, Duranbah.
 
-The stretch between Port Stephens and Port Macquarie comes next, and more of the coast after that. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
+More of the coast comes next. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
 
 ## How do I choose which breaks I see?
 
