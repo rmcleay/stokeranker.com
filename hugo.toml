@@ -9,7 +9,6 @@ enableGitInfo = true
   contact = 'hello@stokeranker.com'
   gtmID = 'GTM-PZXJN5QF'
   appStore = 'https://apps.apple.com/au/app/stokeranker/id6831031645'
-  testflight = 'https://testflight.apple.com/join/22wk1tsR'
-  webApp = 'https://beta.stokeranker.com/'
+  webApp = 'https://app.stokeranker.com/'
   instagram = 'https://www.instagram.com/stokeranker/'
   facebook = 'https://www.facebook.com/profile.php?id=61597273801080'

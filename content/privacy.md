@@ -1,7 +1,7 @@
 +++
 title = 'Privacy policy'
 description = 'How StokeRanker handles information in the app, the web app, and this website.'
-effective = '9 December 2026'
+effective = '11 December 2026'
 +++
 
 StokeRanker is an independent, non-commercial surf forecasting project run by Robert (Rob) McLeay (“we” below). This policy covers the iPhone and iPad app, the Apple Watch app, the StokeRanker web app, and stokeranker.com. Privacy questions: [privacy@stokeranker.com](mailto:privacy@stokeranker.com).
@@ -9,7 +9,7 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 ## In short
 
 - No accounts, no advertising, and no third-party analytics in the iPhone, iPad, Watch, or web app. This website (stokeranker.com) uses Google Tag Manager and Google Analytics to measure visits.
-- The app and the web app send us an anonymous count once a day: a random ID they made for themselves, the breaks you follow, and which break forecasts you opened. It tells us how many people use StokeRanker and which wave maps to draw ahead of time.
+- The app and the web app send us an anonymous count once a day: a random ID they made for themselves, the breaks you follow, which break forecasts you opened, and (in the app) the kinds of board you ride if you said. It tells us how many people use StokeRanker and which wave maps to draw ahead of time.
 - Reading forecasts in the app doesn't ask for your photos, camera, or contacts, and sends nothing that identifies you. It asks for your location only if you choose to use it to pick your area, and that stays on your device.
 - Recorded and imported surfs, tracks, rides, and journal entries sync through your private iCloud. Workouts go to Apple Health only if you allow it. Tracks and motion logs are never sent to our server; shared waves ratings are described below.
 - Our servers see your IP address when you connect, like any website, and may keep it in logs for running and securing the service.
@@ -24,7 +24,7 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 
 **Apple Maps.** The Map tab uses Apple’s MapKit, so Apple receives the requests needed to show the map, under [Apple’s privacy policy](https://www.apple.com/legal/privacy/). The map doesn’t show your location.
 
-**Daily usage count.** Once a day, and again when you open more break forecasts that day, the app sends our server an anonymous count: a random ID the app made for itself, the app version, the breaks you follow, and how many times you opened each break’s forecast that day, with the model and forecast you used. We store only a scrambled (hashed) copy of the ID. It isn’t linked to spot checks, shared ratings, or any Apple identifier. We use it to see how many people use StokeRanker and which wave maps are worth drawing ahead of time. There is no setting to turn it off.
+**Daily usage count.** Once a day, and again when you open more break forecasts that day, the app sends our server an anonymous count: a random ID the app made for itself, the app version, the breaks you follow, and how many times you opened each break’s forecast that day, with the model and forecast you used, and the kinds of board you ticked under Settings → Your boards (types such as shortboard or mid-length, never a board’s name or size). We store only a scrambled (hashed) copy of the ID. It isn’t linked to spot checks, shared ratings, or any Apple identifier. We use it to see how many people use StokeRanker and which wave maps are worth drawing ahead of time. There is no setting to turn it off.
 
 **On your device.** The app remembers your choice of surfer, model, and forecast, and keeps the last forecast it downloaded so it can still show one offline. These stay on your device; your choices may be included in your device backups. Deleting the app removes them from the device.
 
@@ -74,13 +74,13 @@ You can read forecasts without sending anything, decline location and camera per
 
 We use feedback, spot checks, and photos only to check the forecasts, measure where waves break, and improve the models.
 
-## Email and TestFlight
+## Email
 
-If you email us, we receive your address and whatever you write, and use them to reply, arrange access, and handle requests. If you ask to test the app, we use your email address to invite you through Apple’s TestFlight, which Apple runs under [its TestFlight terms](https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html) and [privacy policy](https://www.apple.com/legal/privacy/).
+If you email us, we receive your address and whatever you write, and use them to reply, arrange access, and handle requests.
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and TestFlight as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, and Health as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
 
 ## Keeping and deleting information
 
