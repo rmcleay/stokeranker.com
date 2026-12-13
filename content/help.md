@@ -20,10 +20,12 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-144 breaks on the NSW coast, from Lake Macquarie to Tweed Heads. South to north:
+197 breaks on the NSW coast, from Cronulla to Tweed Heads. Sydney and the Central Coast are new, and a free preview until StokeRanker Pro launches. South to north:
 
-- **Coming soon: Catherine Hill Bay to Cronulla**, including Terrigal, Manly and Bondi.
-- **Lake Macquarie:** Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
+- **Sydney, Cronulla to Bondi:** Shark Island, Cronulla Point, North Cronulla, Elouera, Wanda, Malabar (Long Bay), South Maroubra, Maroubra, Coogee, Bronte, Tamarama, Bondi, North Bondi.
+- **Sydney’s Northern Beaches:** Fairy Bower, Manly (South Steyne), North Steyne, Queenscliff, Freshwater, Curl Curl, North Curl Curl, Dee Why Point, Long Reef, Collaroy, Narrabeen, North Narrabeen, Turimetta, Warriewood, Mona Vale, Bungan, Newport, Bilgola, Avalon, Whale Beach, Palm Beach.
+- **Central Coast:** Killcare, Putty Beach, MacMasters Beach, Copacabana, Avoca Beach, North Avoca, The Haven (Terrigal), Wamberal, Forresters Beach, Bateau Bay, Shelly Beach, Toowoon Bay, North Entrance, Soldiers Beach, Norah Head (Cabbage Tree Bay), Lakes Beach (Budgewoi), Frazer Beach, Moonee Beach (Catherine Hill Bay).
+- **Lake Macquarie:** Catherine Hill Bay, Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
 - **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
 - **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach, Hawks Nest (Bennetts Beach).
 - **Seal Rocks to Forster:** Treachery, Boat Beach (Seal Rocks), Number One Beach (Seal Rocks), Sandbar, Blueys Beach, Boomerang Beach, Elizabeth Beach, Shelly Beach (Pacific Palms), Burgess Beach, One Mile Beach (Forster), Forster Main Beach, Tuncurry breakwall.
