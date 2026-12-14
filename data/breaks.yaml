@@ -1,7 +1,7 @@
-# Public breaks grouped north to south from stokeranker's break catalogue and areas.yaml.
+# Public breaks grouped north to south by region from stokeranker's break catalogue and regions.yaml.
 # Regenerate with: cd ../stokeranker && uv run --all-packages python ../stokeranker.com/scripts/sync_breaks.py
-- id: tweed
-  name: Tweed Coast
+- id: northern-rivers
+  name: Northern Rivers
   breaks:
   - id: duranbah
     name: Duranbah
@@ -23,9 +23,6 @@
     name: Hastings Point
   - id: pottsville
     name: Pottsville
-- id: byron
-  name: Byron Shire
-  breaks:
   - id: south-golden-beach
     name: South Golden Beach
   - id: brunswick-heads
@@ -42,9 +39,6 @@
     name: Byron Main Beach
   - id: broken-head
     name: Broken Head
-- id: ballina
-  name: Lennox Head & Ballina
-  breaks:
   - id: lennox-main-beach
     name: Lennox Head Main Beach
   - id: lennox-point
@@ -65,17 +59,14 @@
     name: Ballina North Wall
   - id: south-ballina
     name: South Ballina
-- id: evans-head
-  name: Evans Head
-  breaks:
   - id: evans-head-north-wall
     name: Evans Head North Wall
   - id: chinamans-beach
     name: Chinamans Beach
   - id: goanna-headland
     name: Goanna Headland
-- id: yamba
-  name: Yamba & Iluka
+- id: clarence-coast
+  name: Clarence Coast
   breaks:
   - id: iluka-bluff
     name: Iluka Bluff
@@ -89,9 +80,6 @@
     name: Angourie Point
   - id: spookys
     name: Spooky Beach
-- id: wooli
-  name: Brooms Head to Wooli
-  breaks:
   - id: brooms-head
     name: Brooms Head
   - id: sandon-north
@@ -106,8 +94,8 @@
     name: Wooli Beach
   - id: wooli-river-mouth
     name: Wooli River Mouth
-- id: woolgoolga
-  name: Red Rock to Woolgoolga
+- id: coffs-coast
+  name: Coffs Coast
   breaks:
   - id: red-rock
     name: Red Rock
@@ -123,9 +111,6 @@
     name: Woolgoolga Beach
   - id: woolgoolga-back
     name: Woolgoolga Back Beach
-- id: northern-beaches
-  name: Coffs Northern Beaches
-  breaks:
   - id: sandy-beach
     name: Sandy Beach
   - id: emerald-main
@@ -136,9 +121,6 @@
     name: Shellys
   - id: moonee-beach
     name: Moonee Beach
-- id: coffs-harbour
-  name: Coffs Harbour
-  breaks:
   - id: diggers-beach
     name: Diggers Beach
   - id: macauleys
@@ -149,9 +131,6 @@
     name: North Wall
   - id: gallows
     name: Gallows
-- id: sawtell
-  name: Sawtell
-  breaks:
   - id: sawtell-trapdoors
     name: Sawtell Trapdoors
   - id: sawtell-main
@@ -160,8 +139,8 @@
     name: Sawtell Island
   - id: sawtell-southies
     name: Sawtell Southies
-- id: nambucca
-  name: Urunga & Nambucca
+- id: nambucca-macleay
+  name: Nambucca and Macleay
   breaks:
   - id: north-beach-mylestom
     name: North Beach Mylestom
@@ -175,16 +154,10 @@
     name: Nambucca Main Beach
   - id: nambucca-heads
     name: Nambucca Heads
-- id: scotts-head
-  name: Scotts Head
-  breaks:
   - id: scotts-head
     name: Scotts Head
   - id: grassy-head
     name: Grassy Head
-- id: south-west-rocks
-  name: South West Rocks
-  breaks:
   - id: laggers-point
     name: Laggers Point
   - id: swr-back-beach
@@ -197,9 +170,6 @@
     name: Gap Beach
   - id: north-smoky
     name: North Smoky
-- id: hat-head
-  name: Hat Head
-  breaks:
   - id: hat-head
     name: Hat Head
   - id: connors-beach
@@ -208,8 +178,8 @@
     name: Third Beach
   - id: hungry-gate
     name: Hungry Gate
-- id: crescent-head
-  name: Crescent Head to Point Plomer
+- id: port-macquarie
+  name: Port Macquarie and Camden Haven
   breaks:
   - id: crescent-head
     name: Crescent Head
@@ -225,9 +195,6 @@
     name: Point Plomer
   - id: queens-head
     name: Queens Head
-- id: port-macquarie
-  name: Port Macquarie
-  breaks:
   - id: north-shore-beach
     name: North Shore Beach
   - id: north-breakwall
@@ -244,9 +211,6 @@
     name: Shelly Beach (Port Macquarie)
   - id: lighthouse-beach-port-macquarie
     name: Lighthouse Beach (Port Macquarie)
-- id: camden-haven
-  name: Lake Cathie to Diamond Head
-  breaks:
   - id: lake-cathie
     name: Lake Cathie
   - id: grants-head
@@ -257,8 +221,8 @@
     name: Diamond Head
   - id: kylies-beach
     name: Kylie's Beach
-- id: manning
-  name: Crowdy Head to Old Bar
+- id: manning-great-lakes
+  name: Manning and Great Lakes
   breaks:
   - id: crowdy-beach
     name: Crowdy Beach
@@ -274,9 +238,6 @@
     name: Wallabi Point
   - id: saltwater-point
     name: Saltwater Point
-- id: forster
-  name: Hallidays Point to Forster
-  breaks:
   - id: diamond-beach
     name: Diamond Beach
   - id: black-head
@@ -289,9 +250,6 @@
     name: One Mile Beach (Forster)
   - id: burgess-beach
     name: Burgess Beach
-- id: pacific-palms
-  name: Pacific Palms to Seal Rocks
-  breaks:
   - id: shelly-beach-pacific-palms
     name: Shelly Beach (Pacific Palms)
   - id: elizabeth-beach
@@ -325,8 +283,8 @@
     name: One Mile Beach (Anna Bay)
   - id: birubi
     name: Birubi (Stockton Beach north end)
-- id: newcastle
-  name: Stockton & Newcastle
+- id: newcastle-lake-macquarie
+  name: Newcastle and Lake Macquarie
   breaks:
   - id: stockton-beach
     name: Stockton Beach
@@ -342,9 +300,6 @@
     name: Dixon Park
   - id: merewether
     name: Merewether
-- id: lake-macquarie
-  name: Lake Macquarie
-  breaks:
   - id: leggy-point
     name: Leggy Point
   - id: dudley
@@ -359,8 +314,8 @@
     name: Caves Beach
   - id: catherine-hill-bay
     name: Catherine Hill Bay
-- id: central-coast-north
-  name: Norah Head to Bateau Bay
+- id: central-coast
+  name: Central Coast
   breaks:
   - id: moonee-beach-central-coast
     name: Moonee Beach (Catho)
@@ -380,9 +335,6 @@
     name: Shelly Beach (Central Coast)
   - id: bateau-bay
     name: Bateau Bay
-- id: central-coast-south
-  name: Terrigal to Killcare
-  breaks:
   - id: forresters-beach
     name: Forresters Beach
   - id: wamberal
@@ -401,8 +353,8 @@
     name: Putty Beach
   - id: killcare
     name: Killcare
-- id: pittwater
-  name: Palm Beach to Narrabeen
+- id: sydney-northern-beaches
+  name: Sydney Northern Beaches
   breaks:
   - id: palm-beach
     name: Palm Beach
@@ -426,9 +378,6 @@
     name: North Narrabeen
   - id: narrabeen
     name: Narrabeen
-- id: manly
-  name: Collaroy to Manly
-  breaks:
   - id: collaroy
     name: Collaroy
   - id: long-reef
@@ -449,8 +398,8 @@
     name: Manly (South Steyne)
   - id: fairy-bower
     name: Fairy Bower
-- id: eastern-suburbs
-  name: Bondi to Malabar
+- id: sydney-east-south
+  name: Sydney Eastern Suburbs and Cronulla
   breaks:
   - id: north-bondi
     name: North Bondi
@@ -468,9 +417,6 @@
     name: South Maroubra
   - id: malabar
     name: Malabar (Long Bay)
-- id: cronulla
-  name: Cronulla
-  breaks:
   - id: wanda
     name: Wanda
   - id: elouera
