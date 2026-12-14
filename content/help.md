@@ -24,7 +24,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 {{< breaks-list >}}
 
-More of the coast comes next. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
+The rest of the NSW South Coast is coming next, followed by Queensland. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
 
 ## How do I choose which breaks I see?
 
