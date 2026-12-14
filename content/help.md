@@ -12,7 +12,7 @@ No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto
 
 ## Is it free?
 
-Yes — right now it costs $0, with no ads and no subscription. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free — automatically from your App Store install, with no sign-up, no card, and no auto-charge when it ends.
+Yes — right now it costs $0, with no ads and no subscription, and we’re in no rush to switch on payments until it gets too expensive to run. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro eventually arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free — automatically from your App Store install, with no sign-up, no card, and no auto-charge when it ends.
 
 ## Which devices does it support?
 
