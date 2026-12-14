@@ -12,7 +12,7 @@ No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto
 
 ## Is it free?
 
-Yes. It costs $0, with no subscription, no ads, and no paid tier. StokeRanker is an independent project, built to surf this stretch of coast better.
+Yes — right now it costs $0, with no ads and no subscription. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free.
 
 ## Which devices does it support?
 
@@ -53,7 +53,7 @@ Each break gets a score out of 100 for each session, with a plain-word summary f
 
 ## How accurate is it?
 
-We compare the scores with spot checks of what the surf was really like, rated 0 to 5. As of December 2026, from over 70 checks, the **Live-Buoy Sets** model was out by 0.8 on average (within one rating step 85% of the time) and **Everyday** by 1.1 (two times in three). Live-Buoy Sets is tuned on these same checks, so expect it to be a little worse on new days.
+We compare the scores with spot checks of what the surf was really like, rated 0 to 5. As of December 2026, from 73 rated checks, the **Live-Buoy Sets** model was out by 0.8 on average (within one rating step 85% of the time) and **Everyday** by 1.1 (two times in three). Live-Buoy Sets is tuned on these same checks, so expect it to be a little worse on new days.
 
 That’s using the same day’s forecast and the measured wind, so days ahead will be less accurate. It’s weakest on big swells, and at sheltered corners on southerly swells. With only a few dozen checks so far, those figures will move as more come in.
 
