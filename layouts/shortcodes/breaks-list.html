@@ -1,0 +1,13 @@
+{{- $web := strings.TrimRight "/" site.Params.webApp -}}
+<div class="break-regions">
+{{- range site.Data.breaks }}
+  <details class="break-region" id="area-{{ .id }}">
+    <summary><span class="break-region-name">{{ .name }}</span><span class="break-region-count">{{ len .breaks }} {{ if eq (len .breaks) 1 }}break{{ else }}breaks{{ end }}</span></summary>
+    <ul class="break-links">
+    {{- range .breaks }}
+      <li><a href="{{ $web }}/{{ .id }}/forecast">{{ .name }}</a></li>
+    {{- end }}
+    </ul>
+  </details>
+{{- end }}
+</div>

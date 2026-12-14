@@ -1,0 +1,483 @@
+# Public breaks grouped north to south from stokeranker's break catalogue and areas.yaml.
+# Regenerate with: cd ../stokeranker && uv run --all-packages python ../stokeranker.com/scripts/sync_breaks.py
+- id: tweed
+  name: Tweed Coast
+  breaks:
+  - id: duranbah
+    name: Duranbah
+  - id: letitia-spit
+    name: Letitia Spit (Tweed South Wall)
+  - id: fingal-head
+    name: Fingal Head
+  - id: dreamtime-beach
+    name: Dreamtime Beach
+  - id: kingscliff
+    name: Kingscliff
+  - id: cabarita
+    name: Cabarita Beach
+  - id: norries-head
+    name: Norries Head
+  - id: bogangar
+    name: Bogangar
+  - id: hastings-point
+    name: Hastings Point
+  - id: pottsville
+    name: Pottsville
+- id: byron
+  name: Byron Shire
+  breaks:
+  - id: south-golden-beach
+    name: South Golden Beach
+  - id: brunswick-heads
+    name: Brunswick Heads
+  - id: belongil
+    name: Belongil
+  - id: wategos
+    name: Wategos
+  - id: the-pass
+    name: The Pass
+  - id: clarkes-beach
+    name: Clarkes Beach
+  - id: byron-main-beach
+    name: Byron Main Beach
+  - id: broken-head
+    name: Broken Head
+- id: ballina
+  name: Lennox Head & Ballina
+  breaks:
+  - id: lennox-main-beach
+    name: Lennox Head Main Beach
+  - id: lennox-point
+    name: Lennox Point
+  - id: boulder-beach
+    name: Boulder Beach
+  - id: skennars-head
+    name: Skennars Head
+  - id: flat-rock
+    name: Flat Rock
+  - id: sharpes-beach
+    name: Sharpes Beach
+  - id: shelly-beach-ballina
+    name: Shelly Beach (Ballina)
+  - id: lighthouse-beach-ballina
+    name: Lighthouse Beach (Ballina)
+  - id: ballina-north-wall
+    name: Ballina North Wall
+  - id: south-ballina
+    name: South Ballina
+- id: evans-head
+  name: Evans Head
+  breaks:
+  - id: evans-head-north-wall
+    name: Evans Head North Wall
+  - id: chinamans-beach
+    name: Chinamans Beach
+  - id: goanna-headland
+    name: Goanna Headland
+- id: yamba
+  name: Yamba & Iluka
+  breaks:
+  - id: iluka-bluff
+    name: Iluka Bluff
+  - id: iluka-north-wall
+    name: Iluka (Clarence North Wall)
+  - id: turners-beach
+    name: Turners Beach
+  - id: yamba-main-beach
+    name: Yamba Main Beach
+  - id: angourie-point
+    name: Angourie Point
+  - id: spookys
+    name: Spooky Beach
+- id: wooli
+  name: Brooms Head to Wooli
+  breaks:
+  - id: brooms-head
+    name: Brooms Head
+  - id: sandon-north
+    name: Sandon (north side)
+  - id: sandon
+    name: Sandon
+  - id: minnie-water
+    name: Minnie Water
+  - id: diggers-camp
+    name: Diggers Camp
+  - id: wooli
+    name: Wooli Beach
+  - id: wooli-river-mouth
+    name: Wooli River Mouth
+- id: woolgoolga
+  name: Red Rock to Woolgoolga
+  breaks:
+  - id: red-rock
+    name: Red Rock
+  - id: corindi-beach
+    name: Corindi Beach
+  - id: arrawarra
+    name: Arrawarra
+  - id: mullawarra
+    name: Mullawarra Beach
+  - id: mullaway
+    name: Mullaway
+  - id: woolgoolga-main
+    name: Woolgoolga Beach
+  - id: woolgoolga-back
+    name: Woolgoolga Back Beach
+- id: northern-beaches
+  name: Coffs Northern Beaches
+  breaks:
+  - id: sandy-beach
+    name: Sandy Beach
+  - id: emerald-main
+    name: Emerald Beach
+  - id: serenity
+    name: Serenity
+  - id: shellys
+    name: Shellys
+  - id: moonee-beach
+    name: Moonee Beach
+- id: coffs-harbour
+  name: Coffs Harbour
+  breaks:
+  - id: diggers-beach
+    name: Diggers Beach
+  - id: macauleys
+    name: Macauleys
+  - id: park-beach
+    name: Park Beach
+  - id: north-wall
+    name: North Wall
+  - id: gallows
+    name: Gallows
+- id: sawtell
+  name: Sawtell
+  breaks:
+  - id: sawtell-trapdoors
+    name: Sawtell Trapdoors
+  - id: sawtell-main
+    name: Sawtell Main
+  - id: sawtell-island
+    name: Sawtell Island
+  - id: sawtell-southies
+    name: Sawtell Southies
+- id: nambucca
+  name: Urunga & Nambucca
+  breaks:
+  - id: north-beach-mylestom
+    name: North Beach Mylestom
+  - id: hungry-head
+    name: Hungry Head
+  - id: wenonah-head
+    name: Wenonah Head
+  - id: valla-beach
+    name: Valla Beach
+  - id: nambucca-main-beach
+    name: Nambucca Main Beach
+  - id: nambucca-heads
+    name: Nambucca Heads
+- id: scotts-head
+  name: Scotts Head
+  breaks:
+  - id: scotts-head
+    name: Scotts Head
+  - id: grassy-head
+    name: Grassy Head
+- id: south-west-rocks
+  name: South West Rocks
+  breaks:
+  - id: laggers-point
+    name: Laggers Point
+  - id: swr-back-beach
+    name: South West Rocks Back Beach
+  - id: swr-main-beach
+    name: South West Rocks Main Beach
+  - id: little-bay
+    name: Little Bay
+  - id: gap-beach
+    name: Gap Beach
+  - id: north-smoky
+    name: North Smoky
+- id: hat-head
+  name: Hat Head
+  breaks:
+  - id: hat-head
+    name: Hat Head
+  - id: connors-beach
+    name: Connors Beach
+  - id: third-beach
+    name: Third Beach
+  - id: hungry-gate
+    name: Hungry Gate
+- id: crescent-head
+  name: Crescent Head to Point Plomer
+  breaks:
+  - id: crescent-head
+    name: Crescent Head
+  - id: goolawah
+    name: Goolawah
+  - id: delicate-nobby
+    name: Delicate Nobby
+  - id: racecourse
+    name: Racecourse
+  - id: big-hill
+    name: Big Hill Point
+  - id: point-plomer
+    name: Point Plomer
+  - id: queens-head
+    name: Queens Head
+- id: port-macquarie
+  name: Port Macquarie
+  breaks:
+  - id: north-shore-beach
+    name: North Shore Beach
+  - id: north-breakwall
+    name: North Breakwall (Hastings River)
+  - id: town-beach
+    name: Town Beach
+  - id: oxley-beach
+    name: Oxley Beach
+  - id: flynns-beach
+    name: Flynns Beach
+  - id: nobbys-beach
+    name: Nobbys Beach
+  - id: shelly-beach-port-macquarie
+    name: Shelly Beach (Port Macquarie)
+  - id: lighthouse-beach-port-macquarie
+    name: Lighthouse Beach (Port Macquarie)
+- id: camden-haven
+  name: Lake Cathie to Diamond Head
+  breaks:
+  - id: lake-cathie
+    name: Lake Cathie
+  - id: grants-head
+    name: Grants Head
+  - id: north-haven
+    name: North Haven (Camden Haven wall)
+  - id: diamond-head
+    name: Diamond Head
+  - id: kylies-beach
+    name: Kylie's Beach
+- id: manning
+  name: Crowdy Head to Old Bar
+  breaks:
+  - id: crowdy-beach
+    name: Crowdy Beach
+  - id: crowdy-head
+    name: Crowdy Head
+  - id: harrington
+    name: Harrington (Manning breakwall)
+  - id: manning-point
+    name: Manning Point
+  - id: old-bar
+    name: Old Bar
+  - id: wallabi-point
+    name: Wallabi Point
+  - id: saltwater-point
+    name: Saltwater Point
+- id: forster
+  name: Hallidays Point to Forster
+  breaks:
+  - id: diamond-beach
+    name: Diamond Beach
+  - id: black-head
+    name: Black Head
+  - id: tuncurry-wall
+    name: Tuncurry breakwall
+  - id: forster-main-beach
+    name: Forster Main Beach
+  - id: one-mile-forster
+    name: One Mile Beach (Forster)
+  - id: burgess-beach
+    name: Burgess Beach
+- id: pacific-palms
+  name: Pacific Palms to Seal Rocks
+  breaks:
+  - id: shelly-beach-pacific-palms
+    name: Shelly Beach (Pacific Palms)
+  - id: elizabeth-beach
+    name: Elizabeth Beach
+  - id: boomerang-beach
+    name: Boomerang Beach
+  - id: blueys-beach
+    name: Blueys Beach
+  - id: sandbar
+    name: Sandbar
+  - id: number-one-beach
+    name: Number One Beach (Seal Rocks)
+  - id: boat-beach
+    name: Boat Beach (Seal Rocks)
+  - id: treachery
+    name: Treachery
+- id: port-stephens
+  name: Port Stephens
+  breaks:
+  - id: hawks-nest
+    name: Hawks Nest (Bennetts Beach)
+  - id: zenith-beach
+    name: Zenith Beach
+  - id: box-beach
+    name: Box Beach
+  - id: fingal-beach
+    name: Fingal Beach
+  - id: samurai-beach
+    name: Samurai Beach
+  - id: one-mile-anna-bay
+    name: One Mile Beach (Anna Bay)
+  - id: birubi
+    name: Birubi (Stockton Beach north end)
+- id: newcastle
+  name: Stockton & Newcastle
+  breaks:
+  - id: stockton-beach
+    name: Stockton Beach
+  - id: stockton-wall
+    name: Stockton breakwall
+  - id: nobbys-newcastle
+    name: Nobbys
+  - id: newcastle-beach
+    name: Newcastle Beach
+  - id: bar-beach
+    name: Bar Beach
+  - id: dixon-park
+    name: Dixon Park
+  - id: merewether
+    name: Merewether
+- id: lake-macquarie
+  name: Lake Macquarie
+  breaks:
+  - id: leggy-point
+    name: Leggy Point
+  - id: dudley
+    name: Dudley Beach
+  - id: dudley-point
+    name: Dudley Point
+  - id: redhead
+    name: Redhead
+  - id: blacksmiths
+    name: Blacksmiths (Swansea wall)
+  - id: caves-beach
+    name: Caves Beach
+  - id: catherine-hill-bay
+    name: Catherine Hill Bay
+- id: central-coast-north
+  name: Norah Head to Bateau Bay
+  breaks:
+  - id: moonee-beach-central-coast
+    name: Moonee Beach (Catho)
+  - id: frazer-beach
+    name: Frazer Beach
+  - id: lakes-beach
+    name: Lakes Beach (Budgewoi)
+  - id: cabbage-tree-bay-norah-head
+    name: Norah Head (Cabbage Tree Bay)
+  - id: soldiers-beach
+    name: Soldiers Beach
+  - id: north-entrance
+    name: North Entrance
+  - id: toowoon-bay
+    name: Toowoon Bay
+  - id: shelly-beach-central-coast
+    name: Shelly Beach (Central Coast)
+  - id: bateau-bay
+    name: Bateau Bay
+- id: central-coast-south
+  name: Terrigal to Killcare
+  breaks:
+  - id: forresters-beach
+    name: Forresters Beach
+  - id: wamberal
+    name: Wamberal
+  - id: terrigal-haven
+    name: The Haven (Terrigal)
+  - id: north-avoca
+    name: North Avoca
+  - id: avoca
+    name: Avoca Beach
+  - id: copacabana
+    name: Copacabana
+  - id: macmasters
+    name: MacMasters Beach
+  - id: putty-beach
+    name: Putty Beach
+  - id: killcare
+    name: Killcare
+- id: pittwater
+  name: Palm Beach to Narrabeen
+  breaks:
+  - id: palm-beach
+    name: Palm Beach
+  - id: whale-beach
+    name: Whale Beach
+  - id: avalon
+    name: Avalon
+  - id: bilgola
+    name: Bilgola
+  - id: newport
+    name: Newport
+  - id: bungan
+    name: Bungan
+  - id: mona-vale
+    name: Mona Vale
+  - id: warriewood
+    name: Warriewood
+  - id: turimetta
+    name: Turimetta
+  - id: north-narrabeen
+    name: North Narrabeen
+  - id: narrabeen
+    name: Narrabeen
+- id: manly
+  name: Collaroy to Manly
+  breaks:
+  - id: collaroy
+    name: Collaroy
+  - id: long-reef
+    name: Long Reef
+  - id: dee-why-point
+    name: Dee Why Point
+  - id: north-curl-curl
+    name: North Curl Curl
+  - id: curl-curl
+    name: Curl Curl
+  - id: freshwater
+    name: Freshwater
+  - id: queenscliff
+    name: Queenscliff
+  - id: north-steyne
+    name: North Steyne
+  - id: manly
+    name: Manly (South Steyne)
+  - id: fairy-bower
+    name: Fairy Bower
+- id: eastern-suburbs
+  name: Bondi to Malabar
+  breaks:
+  - id: north-bondi
+    name: North Bondi
+  - id: bondi
+    name: Bondi
+  - id: tamarama
+    name: Tamarama
+  - id: bronte
+    name: Bronte
+  - id: coogee
+    name: Coogee
+  - id: maroubra
+    name: Maroubra
+  - id: south-maroubra
+    name: South Maroubra
+  - id: malabar
+    name: Malabar (Long Bay)
+- id: cronulla
+  name: Cronulla
+  breaks:
+  - id: wanda
+    name: Wanda
+  - id: elouera
+    name: Elouera
+  - id: north-cronulla
+    name: North Cronulla
+  - id: cronulla-point
+    name: Cronulla Point
+  - id: shark-island
+    name: Shark Island

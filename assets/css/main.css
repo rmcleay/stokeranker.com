@@ -177,6 +177,22 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .prose p,.prose li{color:#334e60}.prose li{margin-bottom:.5rem}.prose ul,.prose ol{padding-left:1.5rem}.prose a{font-weight:550}
 .page-cta{margin-top:3rem}
 
+/* Collapsible north-to-south break list on /help/ */
+.break-regions{display:grid;gap:8px;margin:1.2rem 0 1.4rem}
+.break-region{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.break-region summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;cursor:pointer;list-style:none;font-weight:700;color:var(--ink)}
+.break-region summary::-webkit-details-marker{display:none}
+.break-region summary::after{content:"▸";flex:none;color:var(--blue);font-size:1rem;line-height:1;transition:transform .15s ease}
+.break-region[open] summary::after{transform:rotate(90deg)}
+.break-region summary:hover{background:var(--tint)}
+.break-region summary:focus-visible{outline:3px solid var(--sky);outline-offset:-3px;border-radius:12px}
+.break-region-name{margin-right:auto}
+.break-region-count{font-size:var(--fs-xs);font-weight:600;color:var(--muted);white-space:nowrap}
+.prose .break-links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:4px 16px 16px;border-top:1px solid var(--line)}
+.prose .break-links li{margin:0}
+.prose .break-links a{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink);font-size:var(--fs-sm);font-weight:550;text-decoration:none}
+.prose .break-links a:hover{background:var(--foam);border-color:var(--blue);color:var(--blue);text-decoration:none}
+
 /* wave maps */
 .hero-map{position:relative;margin:0;justify-self:center;max-width:560px}
 .hero-map .map-img{border-radius:18px;box-shadow:0 30px 70px -30px #000a;border:6px solid #fff;transform:rotate(1.5deg)}

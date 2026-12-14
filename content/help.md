@@ -12,7 +12,7 @@ No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto
 
 ## Is it free?
 
-Yes — right now it costs $0, with no ads and no subscription. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free.
+Yes — right now it costs $0, with no ads and no subscription. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free — automatically from your App Store install, with no sign-up, no card, and no auto-charge when it ends.
 
 ## Which devices does it support?
 
@@ -20,24 +20,9 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-197 breaks on the NSW coast, from Cronulla to Tweed Heads. Sydney and the Central Coast are new, and a free preview until StokeRanker Pro launches. South to north:
+197 breaks on the NSW coast, from Tweed Heads to Cronulla. Sydney and the Central Coast are new, and a free preview until StokeRanker Pro launches. North to south — tap any break to open its forecast:
 
-- **Sydney, Cronulla to Bondi:** Shark Island, Cronulla Point, North Cronulla, Elouera, Wanda, Malabar (Long Bay), South Maroubra, Maroubra, Coogee, Bronte, Tamarama, Bondi, North Bondi.
-- **Sydney’s Northern Beaches:** Fairy Bower, Manly (South Steyne), North Steyne, Queenscliff, Freshwater, Curl Curl, North Curl Curl, Dee Why Point, Long Reef, Collaroy, Narrabeen, North Narrabeen, Turimetta, Warriewood, Mona Vale, Bungan, Newport, Bilgola, Avalon, Whale Beach, Palm Beach.
-- **Central Coast:** Killcare, Putty Beach, MacMasters Beach, Copacabana, Avoca Beach, North Avoca, The Haven (Terrigal), Wamberal, Forresters Beach, Bateau Bay, Shelly Beach, Toowoon Bay, North Entrance, Soldiers Beach, Norah Head (Cabbage Tree Bay), Lakes Beach (Budgewoi), Frazer Beach, Moonee Beach (Catherine Hill Bay).
-- **Lake Macquarie:** Catherine Hill Bay, Caves Beach, Blacksmiths (Swansea wall), Redhead, Dudley Point, Dudley Beach, Leggy Point.
-- **Newcastle:** Merewether, Dixon Park, Bar Beach, Newcastle Beach, Nobbys, Stockton breakwall, Stockton Beach.
-- **Port Stephens:** Birubi (Stockton Beach north end), One Mile Beach (Anna Bay), Samurai Beach, Fingal Beach, Box Beach, Zenith Beach, Hawks Nest (Bennetts Beach).
-- **Seal Rocks to Forster:** Treachery, Boat Beach (Seal Rocks), Number One Beach (Seal Rocks), Sandbar, Blueys Beach, Boomerang Beach, Elizabeth Beach, Shelly Beach (Pacific Palms), Burgess Beach, One Mile Beach (Forster), Forster Main Beach, Tuncurry breakwall.
-- **Old Bar and the Manning:** Black Head, Diamond Beach, Saltwater Point, Wallabi Point, Old Bar, Manning Point, Harrington (Manning breakwall).
-- **Crowdy Head to Lake Cathie:** Crowdy Head, Crowdy Beach, Kylie’s Beach, Diamond Head, North Haven (Camden Haven wall), Grants Head, Lake Cathie.
-- **Port Macquarie to Point Plomer:** Lighthouse Beach, Shelly Beach, Nobbys Beach, Flynns Beach, Oxley Beach, Town Beach, North Breakwall, North Shore Beach, Queens Head, Point Plomer, Big Hill Point.
-- **Crescent Head and Hat Head:** Racecourse, Delicate Nobby, Goolawah, Crescent Head, Hungry Gate, Third Beach, Connors Beach, Hat Head.
-- **South West Rocks to Nambucca:** North Smoky, Gap Beach, Little Bay, South West Rocks Main Beach, South West Rocks Back Beach, Laggers Point, Grassy Head, Scotts Head, Nambucca Heads, Nambucca Main Beach, Valla Beach, Wenonah Head, Hungry Head, North Beach Mylestom.
-- **Coffs Coast:** Sawtell Southies, Sawtell Island, Sawtell Main, Sawtell Trapdoors, Gallows, North Wall, Park Beach, Macauleys, Diggers Beach, Moonee Beach, Shellys, Serenity, Emerald Beach, Sandy Beach, Woolgoolga Back Beach, Woolgoolga Beach, Mullaway, Mullawarra, Arrawarra, Corindi Beach, Red Rock.
-- **Wooli to Evans Head:** Wooli River Mouth, Wooli Beach, Diggers Camp, Minnie Water, Sandon, Sandon (north side), Brooms Head, Spooky Beach, Angourie Point, Yamba Main Beach, Turners Beach, Iluka North Wall, Iluka Bluff, Goanna Headland, Chinamans Beach, Evans Head North Wall.
-- **Ballina to Byron:** South Ballina, Ballina North Wall, Lighthouse Beach, Shelly Beach, Sharpes Beach, Flat Rock, Skennars Head, Boulder Beach, Lennox Point, Lennox Head Main Beach, Broken Head, Byron Main Beach, Clarkes Beach, The Pass, Wategos, Belongil.
-- **Brunswick to Tweed Heads:** Brunswick Heads, South Golden Beach, Pottsville, Hastings Point, Bogangar, Norries Head, Cabarita Beach, Kingscliff, Dreamtime Beach, Fingal Head, Letitia Spit, Duranbah.
+{{< breaks-list >}}
 
 More of the coast comes next. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
 
@@ -64,7 +49,7 @@ The forecast source (ECMWF or GFS) supplies the wind and waves. The scoring mode
 - **Everyday** scores the typical wave at each break. It suits surfers who want a wave every few minutes, and it is the fixed reference other models are measured against.
 - **Live-Buoy Sets** lets the sets decide on small days, less a charge for the wait between them, and corrects today’s swell to the nearest live wave buoy: Sydney, Crowdy Head, Coffs Harbour, or Byron Bay. It suits surfers happy to sit and wait for a set. The buoy correction helps most on southerly swell days at sheltered breaks, and only changes the first day of the forecast.
 
-You can switch the model and the forecast source separately. The models keep improving: rated surfs logged on the beach are checked against every model, the models are refitted as the checks build up, and new ones are added as they’re tested. Telling Rob which combination matched the beach is the most useful thing you can do in the trial.
+You can switch the model and the forecast source separately. The models keep improving: rated surfs logged on the beach are checked against every model, the models are refitted as the checks build up, and new ones are added as they’re tested. Telling Rob which combination matched the beach is the most useful feedback you can send.
 
 ## How do I record a surf?
 
@@ -103,6 +88,6 @@ These steps remove the copies you control; they do not erase previously shared r
 
 ## Contact
 
-For bugs, access, questions, or suggestions: [hello@stokeranker.com](mailto:hello@stokeranker.com). Include your device, app version if known, and what you were doing when something went wrong. If Rob sent you a personal web link, please don’t share it.
+For bugs, access, questions, or suggestions: [hello@stokeranker.com](mailto:hello@stokeranker.com). Include your device, app version if known, and what you were doing when something went wrong. If Rob sent you a personal spot-check invite link, please don’t share it.
 
 Follow updates on Instagram ([@stokeranker](https://www.instagram.com/stokeranker/)) and [Facebook](https://www.facebook.com/profile.php?id=61597273801080).
