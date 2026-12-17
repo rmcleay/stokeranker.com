@@ -15,12 +15,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="{{ .Description | default site.Params.description }}">
 <link rel="canonical" href="{{ .Permalink }}"><meta name="theme-color" content="#082e49">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="48x48">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="icon" href="{{ "favicon.png" | relURL }}" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ "favicon.png" | relURL }}">
 <meta property="og:site_name" content="{{ site.Title }}"><meta property="og:locale" content="en_AU">
 <meta property="og:title" content="{{ if .IsHome }}StokeRanker — Find your next surf{{ else }}{{ .Title }} | StokeRanker{{ end }}">
 <meta property="og:description" content="{{ .Description | default site.Params.description }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:image" content="{{ "images/stokeranker.webp" | absURL }}"><meta property="og:image:alt" content="StokeRanker wave artwork">
+<meta property="og:image" content="{{ "images/stokeranker.webp" | absURL }}"><meta property="og:image:alt" content="StokeRanker contour wave logo">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{{ if .IsHome }}StokeRanker — Find your next surf{{ else }}{{ .Title }} | StokeRanker{{ end }}"><meta name="twitter:description" content="{{ .Description | default site.Params.description }}"><meta name="twitter:image" content="{{ "images/stokeranker.webp" | absURL }}">
 {{ if .IsHome }}{{ partial "schema.html" . }}{{ end }}
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
@@ -33,7 +34,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {{- end }}
 <a class="skip" href="#main">Skip to content</a>
 {{ $here := .RelPermalink }}
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="{{ "/" | relURL }}" aria-label="StokeRanker home"><img src="{{ "images/stokeranker.webp" | relURL }}" width="42" height="42" alt=""><span>Stoke<b>Ranker</b></span></a><nav aria-label="Main navigation"><a href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a><a href="{{ "/where-it-breaks/" | relURL }}"{{ if eq $here "/where-it-breaks/" }} aria-current="page"{{ end }}>Where it breaks</a><a href="{{ "/surfs/" | relURL }}"{{ if eq $here "/surfs/" }} aria-current="page"{{ end }}>Surf tracking</a><a href="{{ "/help/" | relURL }}"{{ if eq $here "/help/" }} aria-current="page"{{ end }}>Help</a><a class="nav-cta" href="{{ if or .IsHome (eq $here "/surfs/") (eq $here "/where-it-breaks/") }}#access{{ else }}{{ "/#access" | relURL }}{{ end }}">Try it</a></nav></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="{{ "/" | relURL }}" aria-label="StokeRanker home"><img src="{{ "images/stokeranker.svg" | relURL }}" width="42" height="42" alt=""><span>Stoke<b>Ranker</b></span></a><nav aria-label="Main navigation"><a href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a><a href="{{ "/where-it-breaks/" | relURL }}"{{ if eq $here "/where-it-breaks/" }} aria-current="page"{{ end }}>Where it breaks</a><a href="{{ "/surfs/" | relURL }}"{{ if eq $here "/surfs/" }} aria-current="page"{{ end }}>Surf tracking</a><a href="{{ "/help/" | relURL }}"{{ if eq $here "/help/" }} aria-current="page"{{ end }}>Help</a><a class="nav-cta" href="{{ if or .IsHome (eq $here "/surfs/") (eq $here "/where-it-breaks/") }}#access{{ else }}{{ "/#access" | relURL }}{{ end }}">Try it</a></nav></div></header>
 <main id="main">{{ block "main" . }}{{ end }}</main>
 <footer class="site-footer"><div class="wrap footer-inner"><p>© {{ now.Year }} <a href="mailto:{{ site.Params.contact }}">Robert McLeay</a> · Made on the Coffs Coast.</p><nav aria-label="Footer"><a href="{{ "/help/" | relURL }}">Help</a><span aria-hidden="true">|</span><a href="{{ "/privacy/" | relURL }}">Privacy policy</a><span aria-hidden="true">|</span><a class="social-link" href="{{ site.Params.instagram }}" target="_blank" rel="noopener me">{{ partial "social-icon.html" "instagram" }}Instagram</a><span aria-hidden="true">|</span><a class="social-link" href="{{ site.Params.facebook }}" target="_blank" rel="noopener me">{{ partial "social-icon.html" "facebook" }}Facebook</a><span aria-hidden="true">|</span><a href="https://fearthecow.net/" target="_blank" rel="noopener">Other projects by Rob ↗</a></nav></div></footer>
 </body></html>
