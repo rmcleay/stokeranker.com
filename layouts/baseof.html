@@ -21,7 +21,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:site_name" content="{{ site.Title }}"><meta property="og:locale" content="en_AU">
 <meta property="og:title" content="{{ if .IsHome }}StokeRanker — Find your next surf{{ else }}{{ .Title }} | StokeRanker{{ end }}">
 <meta property="og:description" content="{{ .Description | default site.Params.description }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:image" content="{{ "images/stokeranker.webp" | absURL }}"><meta property="og:image:alt" content="StokeRanker SR wave logo">
+<meta property="og:image" content="{{ "images/stokeranker.webp" | absURL }}"><meta property="og:image:alt" content="StokeRanker barrel wave logo">
 <meta name="twitter:card" content="summary"><meta name="twitter:title" content="{{ if .IsHome }}StokeRanker — Find your next surf{{ else }}{{ .Title }} | StokeRanker{{ end }}"><meta name="twitter:description" content="{{ .Description | default site.Params.description }}"><meta name="twitter:image" content="{{ "images/stokeranker.webp" | absURL }}">
 {{ if .IsHome }}{{ partial "schema.html" . }}{{ end }}
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
