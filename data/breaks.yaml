@@ -427,3 +427,155 @@
     name: Cronulla Point
   - id: shark-island
     name: Shark Island
+- id: illawarra
+  name: Illawarra
+  breaks:
+  - id: garie-beach
+    name: Garie Beach
+  - id: burning-palms
+    name: Burning Palms
+  - id: stanwell-park
+    name: Stanwell Park
+  - id: coalcliff
+    name: Coalcliff
+  - id: coledale
+    name: Coledale
+  - id: austinmer
+    name: Austinmer
+  - id: thirroul
+    name: Thirroul
+  - id: sandon-point
+    name: Sandon Point
+  - id: bulli
+    name: Bulli
+  - id: bellambi
+    name: Bellambi
+  - id: corrimal
+    name: Corrimal
+  - id: north-wollongong
+    name: North Wollongong
+  - id: wollongong-city-beach
+    name: Wollongong City Beach
+  - id: port-kembla-mm-beach
+    name: Port Kembla (MM Beach)
+  - id: windang
+    name: Windang
+  - id: windang-island
+    name: Windang Island
+  - id: warilla
+    name: Warilla
+  - id: shellharbour-north
+    name: Shellharbour North
+  - id: the-farm
+    name: The Farm (Killalea)
+  - id: mystics
+    name: Mystics (Minnamurra)
+  - id: jones-beach
+    name: Jones Beach
+  - id: bombo
+    name: Bombo
+  - id: kiama-surf-beach
+    name: Kiama Surf Beach
+  - id: easts-beach
+    name: Easts Beach
+  - id: werri-beach
+    name: Werri Beach
+  - id: werri-point
+    name: Werri Point
+  - id: gerroa
+    name: Gerroa
+- id: shoalhaven
+  name: Shoalhaven and Jervis Bay
+  breaks:
+  - id: seven-mile-beach
+    name: Seven Mile Beach
+  - id: shoalhaven-heads
+    name: Shoalhaven Heads
+  - id: culburra-beach
+    name: Culburra Beach
+  - id: warrain-beach
+    name: Warrain Beach
+  - id: currarong
+    name: Currarong
+  - id: cave-beach
+    name: Cave Beach
+  - id: sussex-inlet-bar
+    name: Sussex Inlet Bar
+  - id: cudmirrah-beach
+    name: Cudmirrah Beach
+  - id: berrara
+    name: Berrara
+  - id: bendalong
+    name: Bendalong
+  - id: manyana-green-island
+    name: Manyana (Green Island)
+  - id: narrawallee
+    name: Narrawallee
+  - id: mollymook
+    name: Mollymook
+  - id: ulladulla-racecourse
+    name: Ulladulla (Racecourse)
+  - id: dolphin-point
+    name: Dolphin Point
+  - id: tabourie-beach
+    name: Tabourie Beach
+  - id: bawley-point
+    name: Bawley Point
+- id: eurobodalla
+  name: Eurobodalla
+  breaks:
+  - id: north-durras
+    name: North Durras
+  - id: south-durras
+    name: South Durras
+  - id: surf-beach-batemans
+    name: Surf Beach (Batemans Bay)
+  - id: malua-bay
+    name: Malua Bay
+  - id: guerilla-bay
+    name: Guerilla Bay
+  - id: tomakin
+    name: Tomakin
+  - id: broulee
+    name: Broulee
+  - id: moruya-heads
+    name: Moruya Heads (Bengello)
+  - id: congo-point
+    name: Congo Point (The Suck)
+  - id: tuross-head
+    name: Tuross Head
+  - id: potato-point
+    name: Potato Point
+  - id: dalmeny
+    name: Dalmeny
+  - id: narooma-surf-beach
+    name: Narooma Surf Beach
+  - id: handkerchief-beach
+    name: Handkerchief Beach
+- id: sapphire-coast
+  name: Sapphire Coast
+  breaks:
+  - id: bermagui
+    name: Bermagui (Horseshoe Bay)
+  - id: beares-beach
+    name: Beares Beach
+  - id: cuttagee
+    name: Cuttagee
+  - id: aragunnu
+    name: Aragunnu
+  - id: tathra-beach
+    name: Tathra Beach
+  - id: bournda
+    name: Bournda
+  - id: tura-beach
+    name: Tura Beach
+  - id: short-point
+    name: Short Point
+  - id: merimbula-main-beach
+    name: Merimbula Main Beach
+  - id: pambula-river-mouth
+    name: Pambula River Mouth
+  - id: aslings-beach
+    name: Aslings Beach (Eden)
+  - id: nadgee
+    name: Nadgee
