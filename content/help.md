@@ -32,6 +32,14 @@ The first time you open StokeRanker it asks where you surf from, by your phone�
 
 In the web app, the Breaks menu lists your starred breaks and your area’s. **See all breaks** opens the whole coast, area by area, with a search box and a star on each break.
 
+## Can I plan a surf with friends?
+
+Yes: **Surf Together**. Tap **Just me** (the Surf with menu) above the forecast and add up to three friends, each with how they like to surf (mellow, all-round or performance) and the boards they ride. The board then ranks every break for the group: the big number is the group’s score, the lowest of anyone’s at that break and hour, and each rider’s own score sits beside it. Your friends’ names stay on your devices (and in your iCloud on iPhone and iPad); only how each of you surfs and your boards are sent, to score the group. It works in the app and the web app.
+
+## What’s the swell map?
+
+The **Map** tab shows every break’s score along the coast. Zoom in and the swell appears: wave height in colour, with the swell and wind moving across the water, worked out from our own wave model near the coast. Press play to step through the next three days, or tap a break for its score, wind and swell at that hour.
+
 ## What do the scores mean?
 
 Each break gets a score out of 100 for each session, with a plain-word summary from *unsurfable* to *good*. The score depends on the surfer profile you choose (All-round, Mellow, or Performance), so a mellow morning and a punchy performance session can rank the breaks differently. Open a break to see the swell, wind, tide, and shelter behind its score. A higher score is an estimate, not a promise of good or safe surf.
