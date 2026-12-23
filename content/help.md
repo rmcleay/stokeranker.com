@@ -20,7 +20,7 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## Where does it cover?
 
-267 breaks on the NSW coast, from Tweed Heads to Nadgee. The South Coast, from Garie Beach down, is new. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. North to south — tap any break to open its forecast:
+267 breaks on the NSW coast, from Tweed Heads to the Victorian border. The South Coast, from Garie Beach down, is new. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. North to south — tap any break to open its forecast:
 
 {{< breaks-list >}}
 
