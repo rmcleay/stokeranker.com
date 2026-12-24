@@ -21,6 +21,8 @@ The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. R
 
 ## How do I install it on Android?
 
+{{< android-qr >}}
+
 1. On your phone, open [app.stokeranker.com/#install](https://app.stokeranker.com/#install) in Chrome.
 2. Tap **Install app**, then **Install**. StokeRanker appears with your other apps.
 

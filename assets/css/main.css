@@ -173,6 +173,8 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .page-heading .lede{color:var(--muted)}
 .updated{font-size:var(--fs-sm);color:var(--muted)}
 .prose{max-width:808px;padding-bottom:88px;overflow-wrap:anywhere}
+.qr{display:flex;align-items:center;gap:20px;max-width:440px;margin:0 0 1.5rem;padding:16px;border:1px solid var(--line);border-radius:16px;background:#fff}.qr img{flex:none}.qr figcaption{color:#334e60}
+@media(max-width:760px){.qr{display:none}}
 .prose h2{font-weight:700;font-size:1.5rem;letter-spacing:-.02em;line-height:1.35;margin:2.6rem 0 1rem}
 .prose h3{font-size:1.2rem;margin-top:2rem}
 .prose p,.prose li{color:#334e60}.prose li{margin-bottom:.5rem}.prose ul,.prose ol{padding-left:1.5rem}.prose a{font-weight:550}
