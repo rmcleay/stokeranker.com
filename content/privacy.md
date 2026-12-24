@@ -64,6 +64,8 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **Which breaks to show.** If you choose to see only starred breaks or those near you, the web app keeps that choice in a preference cookie on your device for up to a year. The cookie holds the choice, the names of your starred breaks and, for Near me, the names of the breaks within the distance you picked, and your browser sends it with each forecast page so the server can draw the shorter list. For Near me the browser asks for your location; the page works out which breaks are nearby itself and keeps your approximate position (rounded to about a kilometre) in the browser’s storage. Your position is never sent to us, though the list of nearby breaks shows roughly which stretch of coast you’re on. Clearing the site’s data in your browser removes all of it.
 
+**Forecasts kept on Android.** In Android browsers, and in the app you install from them, StokeRanker keeps copies of the forecast pages you open, so they still work without a signal. They stay on your device, aren’t shown once they’re 48 hours old, and go when you clear the site’s data.
+
 **Daily usage count.** The web app sends the same anonymous daily count as the app, from a random ID kept in your browser’s storage. Private windows and browsers that block site data send nothing, and clearing the site’s data removes the ID.
 
 **Feedback on a forecast.** If you send feedback, we store the reasons and comments you give, the forecast it was about (break, time, surfer profile, model, forecast, and score shown), the time and browser information, and your device record if you have one. Your IP address is used briefly to limit repeated submissions. Please don’t put personal or sensitive details in comments.

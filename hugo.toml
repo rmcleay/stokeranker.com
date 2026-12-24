@@ -10,5 +10,6 @@ enableGitInfo = true
   gtmID = 'GTM-PZXJN5QF'
   appStore = 'https://apps.apple.com/au/app/stokeranker/id6831031645'
   webApp = 'https://app.stokeranker.com/'
+  androidApp = 'https://app.stokeranker.com/#install' # opens the web app's install sheet on Android; elsewhere, just the web app
   instagram = 'https://www.instagram.com/stokeranker/'
   facebook = 'https://www.facebook.com/profile.php?id=61597273801080'

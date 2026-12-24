@@ -5,8 +5,8 @@
       <p class="eyebrow">Maximise your stoke.</p>
       <h1>Where to surf, <span>and why.</span></h1>
       <p class="lede">StokeRanker ranks 267 breaks along the whole NSW coast, from Tweed Heads to the Vic border, for the session you can actually surf, shows the reasons behind every score, and tracks your surfs on Apple Watch.</p>
-      <div class="actions">{{ partial "cta.html" . }}<a class="ghost" href="{{ site.Params.webApp }}" rel="noopener">Open the web app ↗</a></div>
-      <ul class="chips" aria-label="At a glance"><li>Free</li><li>No ads</li><li>iPhone, iPad, Apple Watch, and the web</li></ul>
+      <div class="actions">{{ partial "cta.html" . }}{{ partial "android.html" . }}<a class="ghost" href="{{ site.Params.webApp }}" rel="noopener">Open the web app ↗</a></div>
+      <ul class="chips" aria-label="At a glance"><li>Free</li><li>No ads</li><li>iPhone, iPad, Apple Watch, Android, and the web</li></ul>
     </div>
     <div class="stage" role="group" aria-label="StokeRanker on iPad, iPhone, and Apple Watch">
       {{ partial "device.html" (dict "name" "ipad-forecast" "width" 560 "class" "stage-back" "eager" true "alt" "StokeRanker on iPad: Tuesday’s dawn session ranks Park Beach first at 82, good, then Mullaway and Sawtell Main at 78, with Park Beach’s hour-by-hour chart, wind, swell, and tide.") }}

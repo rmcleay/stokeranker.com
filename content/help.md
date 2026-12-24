@@ -6,6 +6,7 @@ description = 'How to try StokeRanker, use the forecasts, and get in touch.'
 ## How do I get access?
 
 - **iPhone, iPad, and Apple Watch:** download [StokeRanker from the App Store](https://apps.apple.com/au/app/stokeranker/id6831031645) on your iPhone or iPad. The Watch app comes with it.
+- **Android:** open [the install page](https://app.stokeranker.com/#install) on your phone and tap **Install app**. See [How do I install it on Android?](#how-do-i-install-it-on-android)
 - **Any browser:** open the web app at [app.stokeranker.com](https://app.stokeranker.com/).
 
 No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto:hello@stokeranker.com).
@@ -16,7 +17,16 @@ Yes — right now it costs $0, with no ads and no subscription, and we’re in n
 
 ## Which devices does it support?
 
-The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. The iPhone and iPad app also has Home Screen and Lock Screen widgets. The web app works in a modern browser, for forecasts only.
+The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. The iPhone and iPad app also has Home Screen and Lock Screen widgets. On Android, StokeRanker installs from your browser, for forecasts only: it doesn’t record surfs, and there’s no Wear OS app. The web app works in any modern browser, also for forecasts only.
+
+## How do I install it on Android?
+
+1. On your phone, open [app.stokeranker.com/#install](https://app.stokeranker.com/#install) in Chrome.
+2. Tap **Install app**, then **Install**. StokeRanker appears with your other apps.
+
+If nothing asks you to install it, open Chrome’s menu (the three dots), then tap **Add to Home screen** and **Install**. It isn’t in the Play Store. If the link opened inside Facebook or Instagram, open it in Chrome first.
+
+The app has the board, the swell map, and Sea & Wind in tabs, and opens full screen. The forecasts you looked at in the last two days still open when you have no signal. It updates itself. To remove it, uninstall it like any other app.
 
 ## Where does it cover?
 
@@ -90,7 +100,7 @@ There is no single “delete everything” button. Deleting a surf in the app hi
 3. **Remove the iCloud copy.** On your iPhone or iPad, open **Settings → your name → iCloud → Storage** (or **Manage Account Storage**), select **StokeRanker**, and use the option to delete its data. This removes the private cloud journal, including hidden surfs. Turning sync off alone does not erase it. If StokeRanker is not listed or no deletion option appears, contact us for help; we cannot delete your private iCloud data on your behalf. Apple explains [how third-party app data is stored in iCloud](https://support.apple.com/en-ie/guide/icloud/mm62d92d6b3e/icloud).
 4. **Remove Health data separately.** In the Health app, review StokeRanker under your profile’s **Apps** or **Apps and Services**, and delete the data it saved. Deleting StokeRanker or its iCloud journal does not delete Health workouts or routes. Keep data from other apps unless you also want to remove it.
 5. **Check backups, files, and shared copies.** Remove any exported cards or original import files you no longer want, including copies in Files, Photos, or other services and their Recently Deleted folders. Review device backups separately: older backups may contain app data, and restoring one can bring it back. Apple’s [iCloud storage guide](https://support.apple.com/en-us/108922) explains backup management. Avoid deleting a whole-device backup unless you intend to lose the other data in it too. Copies sent to other people or services must be removed there.
-6. **Clear the web app’s local data.** Clear the StokeRanker web app’s cookies and website data in your browser. This removes local preferences and the browser’s device identifier; it does not delete server records.
+6. **Clear the web app’s local data.** On Android, uninstall StokeRanker if you installed it. Then clear the StokeRanker web app’s cookies and website data in your browser. This removes local preferences and the browser’s device identifier; it does not delete server records.
 
 These steps remove the copies you control; they do not erase previously shared ratings from our server. Server retention and backups are described in the [privacy policy](/privacy/).
 
