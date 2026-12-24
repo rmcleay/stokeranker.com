@@ -66,7 +66,7 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **Forecasts kept on Android.** In Android browsers, and in the app you install from them, StokeRanker keeps copies of the forecast pages you open, so they still work without a signal. They stay on your device, aren’t shown once they’re 48 hours old, and go when you clear the site’s data.
 
-**Daily usage count.** The web app sends the same anonymous daily count as the app, from a random ID kept in your browser’s storage. Private windows and browsers that block site data send nothing, and clearing the site’s data removes the ID.
+**Daily usage count.** The web app sends the same anonymous daily count as the app, from a random ID kept in your browser’s storage, and says whether you opened it in a browser or as the installed Android app. Private windows and browsers that block site data send nothing, and clearing the site’s data removes the ID.
 
 **Feedback on a forecast.** If you send feedback, we store the reasons and comments you give, the forecast it was about (break, time, surfer profile, model, forecast, and score shown), the time and browser information, and your device record if you have one. Your IP address is used briefly to limit repeated submissions. Please don’t put personal or sensitive details in comments.
 
