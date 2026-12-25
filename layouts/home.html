@@ -36,6 +36,12 @@
     <li><a href="{{ $web }}/{{ . }}/forecast">{{ with index $names . }}{{ . }}{{ else }}{{ errorf "home.html: a quick-breaks id isn't in data/breaks.yaml" }}{{ end }}</a></li>
   {{- end }}
   </ul>
+  <h3>By region</h3>
+  <ul>
+  {{- range site.Data.breaks }}
+    <li><a href="{{ $web }}/regions/{{ .id }}">{{ .name }}</a></li>
+  {{- end }}
+  </ul>
   <p><a class="more" href="{{ $web }}/breaks">All {{ len $names }} breaks <span aria-hidden="true">→</span></a></p>
 </section>
 

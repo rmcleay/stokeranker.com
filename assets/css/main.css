@@ -74,6 +74,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .stats span{font-size:var(--fs-sm);color:var(--muted)}
 .quick-breaks{padding-block:24px 8px}
 .quick-breaks h2{margin:0 0 14px;font-size:1.35rem}
+.quick-breaks h3{margin:22px 0 12px;font-size:1.05rem}
 .quick-breaks ul{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
 .quick-breaks li a{display:block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none}
 .quick-breaks p{margin:0}
@@ -195,6 +196,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .break-region summary:hover{background:var(--tint)}
 .break-region summary:focus-visible{outline:3px solid var(--sky);outline-offset:-3px;border-radius:10px}
 .break-region-name{margin-right:auto}
+.break-region-all{margin:0;padding:0 14px 14px;font-weight:600}
 .break-region-count{font-size:var(--fs-xs);font-weight:600;color:var(--muted);white-space:nowrap}
 .prose .break-links{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:10px 14px 12px;border-top:1px solid var(--line)}
 .prose .break-links li{margin:0}
