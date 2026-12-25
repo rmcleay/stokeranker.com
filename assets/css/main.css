@@ -72,6 +72,11 @@ nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-
 .stats p{container-type:inline-size;margin:0;padding:22px 24px;background:#fff;border-radius:18px;box-shadow:0 1px 0 var(--line),0 12px 30px -20px #021b2f40}
 .stats strong{display:block;white-space:nowrap;font-size:min(clamp(1.9rem,3vw,2.5rem),15cqi);font-weight:800;letter-spacing:-.04em;line-height:1.1;color:var(--blue)}
 .stats span{font-size:var(--fs-sm);color:var(--muted)}
+.quick-breaks{padding-block:24px 8px}
+.quick-breaks h2{margin:0 0 14px;font-size:1.35rem}
+.quick-breaks ul{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.quick-breaks li a{display:block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none}
+.quick-breaks p{margin:0}
 
 /* Sections */
 .section{padding-block:96px}

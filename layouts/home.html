@@ -26,6 +26,19 @@
   </div>
 </section>
 
+{{- /* Forecast links for people and search engines; ids are the app's break ids (data/breaks.yaml). */}}
+{{- $web := strings.TrimRight "/" site.Params.webApp }}
+{{- $names := dict }}{{ range site.Data.breaks }}{{ range .breaks }}{{ $names = merge $names (dict .id .name) }}{{ end }}{{ end }}
+<section class="wrap quick-breaks" aria-labelledby="quick-breaks">
+  <h2 id="quick-breaks">Surf forecasts, break by break</h2>
+  <ul>
+  {{- range slice "duranbah" "the-pass" "lennox-point" "angourie-point" "shellys" "diggers-beach" "sawtell-main" "crescent-head" "flynns-beach" "merewether" "north-narrabeen" "bondi" }}
+    <li><a href="{{ $web }}/{{ . }}/forecast">{{ with index $names . }}{{ . }}{{ else }}{{ errorf "home.html: a quick-breaks id isn't in data/breaks.yaml" }}{{ end }}</a></li>
+  {{- end }}
+  </ul>
+  <p><a class="more" href="{{ $web }}/breaks">All {{ len $names }} breaks <span aria-hidden="true">→</span></a></p>
+</section>
+
 <section id="features" class="section wrap">
   <div class="section-heading centered"><p class="eyebrow">A little local knowledge</p><h2>Same swell. Different beach.</h2><p>A headland, the tide, and the angle of the swell can change the story. StokeRanker models those differences for each break.</p></div>
   <div class="cards">
