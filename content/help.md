@@ -13,7 +13,7 @@ No account or sign-up is needed. Questions? Email [hello@stokeranker.com](mailto
 
 ## Is it free?
 
-Yes — right now it costs $0, with no ads and no subscription, and we’re in no rush to switch on payments until it gets too expensive to run. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. When Pro eventually arrives, locals from Port Macquarie to Evans Head will stay free forever, and everyone who installs early gets a year of Pro free — automatically from your App Store install, with no sign-up, no card, and no auto-charge when it ends.
+Yes. It costs $0, with no ads and no subscription.
 
 ## Which devices does it support?
 
@@ -32,7 +32,7 @@ The app has the board, the swell map, and Sea & Wind in tabs, and opens full scr
 
 ## Where does it cover?
 
-267 breaks on the NSW coast, from Tweed Heads to the Victorian border. The South Coast, from Garie Beach down, is new. Sydney and the Central Coast are a free preview until StokeRanker Pro launches. North to south — tap any break to open its forecast:
+267 breaks on the NSW coast, from Tweed Heads to the Victorian border. The South Coast, from Garie Beach down, is new. North to south — tap any break to open its forecast:
 
 {{< breaks-list >}}
 
