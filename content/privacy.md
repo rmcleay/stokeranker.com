@@ -1,7 +1,7 @@
 +++
 title = 'Privacy policy'
 description = 'How StokeRanker handles information in the app, the web app, and this website.'
-effective = '11 December 2026'
+effective = '30 December 2026'
 +++
 
 StokeRanker is an independent, non-commercial surf forecasting project run by Robert (Rob) McLeay (“we” below). This policy covers the iPhone and iPad app, the Apple Watch app, the StokeRanker web app, and stokeranker.com. Privacy questions: [privacy@stokeranker.com](mailto:privacy@stokeranker.com).
@@ -11,6 +11,7 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 - No accounts, no advertising, and no third-party analytics in the iPhone, iPad, Watch, or web app. This website (stokeranker.com) uses Google Tag Manager and Google Analytics to measure visits.
 - The app and the web app send us an anonymous count once a day: a random ID they made for themselves, the breaks you follow, which break forecasts you opened, and (in the app) the kinds of board you ride if you said. It tells us how many people use StokeRanker and which wave maps to draw ahead of time.
 - Reading forecasts in the app doesn't ask for your photos, camera, or contacts, and sends nothing that identifies you. It asks for your location only if you choose to use it to pick your area, and that stays on your device.
+- Secret Spots are optional. If you add one, our server keeps its name and exact position under a random identifier for your device, so we can forecast it. We don’t list it for anyone else, though a map can be shared between spots very close together. [More about Secret Spots](#secret-spots).
 - Recorded and imported surfs, tracks, rides, and journal entries sync through your private iCloud. Workouts go to Apple Health only if you allow it. Tracks and motion logs are never sent to our server; shared waves ratings are described below.
 - Our servers see your IP address when you connect, like any website, and may keep it in logs for running and securing the service.
 - What you choose to send through the app or the web app (feedback, spot checks, and photos) is stored so we can check and improve the forecasts. These submissions are separate from your private iCloud journal.
@@ -18,17 +19,17 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 
 ## The iPhone and iPad app
 
-**What it sends.** The app downloads forecasts, break details, and wave maps from the StokeRanker server. Each request says which surfer profile, scoring model, and forecast you chose, which breaks to include (the breaks in your area plus your starred breaks), and for a break page or map, which break and hour. That describes a forecast, not you, though the list of breaks shows roughly which stretch of coast you surf.
+**What it sends.** The app downloads forecasts, break details, and wave maps from the StokeRanker server. Each request says which surfer profile, scoring model, and forecast you chose, which breaks to include (the breaks in your area plus your starred breaks), and for a break page or map, which break and hour. That describes a forecast, not you, though the list of breaks shows roughly which stretch of coast you surf. If you have Secret Spots, requests that include them also carry the random identifier for your device, so the server knows which spots to send.
 
 **What our server receives.** As with any internet service, the server and the hosting in front of it receive your IP address, the time, the address requested, and basic client information. These may be kept in access and error logs to run, secure, and troubleshoot the service. They aren't used for advertising, profiling, or tracking.
 
 **Apple Maps.** The Map tab uses Apple’s MapKit, so Apple receives the requests needed to show the map, under [Apple’s privacy policy](https://www.apple.com/legal/privacy/). The map doesn’t show your location.
 
-**Daily usage count.** Once a day, and again when you open more break forecasts that day, the app sends our server an anonymous count: a random ID the app made for itself, the app version, the breaks you follow, and how many times you opened each break’s forecast that day, with the model and forecast you used, and the kinds of board you ticked under Settings → Your boards (types such as shortboard or mid-length, never a board’s name or size). We store only a scrambled (hashed) copy of the ID. It isn’t linked to spot checks, shared ratings, or any Apple identifier. We use it to see how many people use StokeRanker and which wave maps are worth drawing ahead of time. There is no setting to turn it off.
+**Daily usage count.** Once a day, and again when you open more break forecasts that day, the app sends our server an anonymous count: a random ID the app made for itself, the app version, the breaks you follow, and how many times you opened each break’s forecast that day, with the model and forecast you used, and the kinds of board you ticked under Settings → Your boards (types such as shortboard or mid-length, never a board’s name or size). We store only a scrambled (hashed) copy of the ID. It isn’t linked to spot checks, shared ratings, or any Apple identifier. We use it to see how many people use StokeRanker and which wave maps are worth drawing ahead of time. Secret Spots aren’t kept in this count. There is no setting to turn it off.
 
 **On your device.** The app remembers your choice of surfer, model, and forecast, and keeps the last forecast it downloaded so it can still show one offline. These stay on your device; your choices may be included in your device backups. Deleting the app removes them from the device.
 
-When you choose your area, you can search for a town or let the app use your location. If you use your location, the app asks for it while you’re using it, rounds it to about a kilometre, and keeps it on your device to pick the breaks within the distance you chose. Your position is never sent to our server; only the resulting list of breaks is, as described above. Your starred breaks are kept on the device and included in that list. You can turn location off in Settings at any time.
+When you choose your area, you can search for a town or let the app use your location. If you use your location, the app asks for it while you’re using it, rounds it to about a kilometre, and keeps it on your device to pick the breaks within the distance you chose. This position is never sent to our server; only the resulting list of breaks is, as described above. A pin you drop for a [Secret Spot](#secret-spots) is different: that is sent. Your starred breaks are kept on the device and included in that list. You can turn location off in Settings at any time.
 
 **Widgets.** Home Screen and Lock Screen widgets show the forecast for your breaks. The app passes them a small copy of the forecast it already downloaded, kept on your device, and widgets refresh it from our server with the same kind of forecast request the app makes.
 
@@ -50,7 +51,7 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **The forecast beside a surf.** To show the forecast beside a surf, the app asks the StokeRanker server for the forecast at that break and time, with your surfer profile, model, and forecast choices, like any other forecast request. Your track, motion, and heart rate are never sent to our server. Only the journal fields described under Shared ratings below are sent when you share ratings. Like any request, it reaches our server with your IP address and may appear in its logs, so those logs can show that a device asked about a given break and time.
 
-**Shared ratings.** Settings → Surf journal → Share ratings is on by default. When you rate the waves at a confirmed StokeRanker break, the app sends the break, the time halfway through the surf, your waves rating, and the set size you entered to our server as a spot check. Existing eligible ratings may be sent when sharing starts. Ratings at your own spots and ratings merely imported from another app are not sent. Submissions are linked to a random identifier for your device and an identifier for the surf, with no name or StokeRanker account. We use them to check and improve forecasts. While sharing is enabled, changing or clearing a rating, or deleting its surf, queues an update or removal on the server; it takes effect when the request succeeds. Turning sharing off stops new submissions but does not erase earlier ones. Shared ratings are deidentified: we do not know which ratings belong to you, so we cannot identify them for deletion in response to a request. An invite code marks ratings for use in model checks; it does not control whether the server stores them.
+**Shared ratings.** Settings → Surf journal → Share ratings is on by default. When you rate the waves at a confirmed StokeRanker break, the app sends the break, the time halfway through the surf, your waves rating, and the set size you entered to our server as a spot check. Existing eligible ratings may be sent when sharing starts. Ratings at your own spots, including Secret Spots, and ratings merely imported from another app are not sent. Submissions are linked to a random identifier for your device and an identifier for the surf, with no name or StokeRanker account. We use them to check and improve forecasts. While sharing is enabled, changing or clearing a rating, or deleting its surf, queues an update or removal on the server; it takes effect when the request succeeds. Turning sharing off stops new submissions but does not erase earlier ones. Shared ratings are deidentified: we do not know which ratings belong to you, so we cannot identify them for deletion in response to a request. An invite code marks ratings for use in model checks; it does not control whether the server stores them.
 
 **Medals.** Medals are worked out on your device from your surf journal and a small log of the forecasts, widgets, and spot checks you’ve opened or sent. That log stays on your device and is never sent to our server.
 
@@ -58,11 +59,37 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **Deleting surfs.** Deleting a surf hides it from the journal but retains its data, including its track, on your devices and in iCloud. Deleting the app removes its local journal, not the iCloud copy or submissions already stored on our server. Workouts saved to Apple Health stay there until you delete them in the Health app. See [How do I delete all my stored data?](/help/#how-do-i-delete-all-my-stored-data) for the separate steps.
 
+## Secret Spots
+
+Secret Spots are private breaks you can add for yourself, where the app or web app offers them. They’re optional: if you don’t add one, none of this applies.
+
+**What we keep.** When you add a spot, we store its name, the exact position of your pin, and the way it faces and the kind of break if you give them. We also store what we work out from those, such as its forecast and maps. It’s all kept under a random identifier for your device. We use it to work out the forecasts, rankings, and maps we show you.
+
+**Who can see them.** Your spots are shown to you on your own devices, and we don’t publish them or list them for anyone else. There is one exception, for maps of spots very close together, described below. Whoever runs our server (Rob) could technically look up a spot’s name and position in the database. Names can also appear in your widgets and on your watch face, where people near you could read them.
+
+**Your other devices.** Once you have a spot, the app keeps a random key in your iCloud. Your devices show it to our server so they can share one list, and each can see, change, and delete the spots. Anyone using the same iCloud account can too. We store only a scrambled (hashed) copy of the key. The app doesn’t put your spots’ names or pins in iCloud.
+
+**Spots close together.** If someone else adds a spot within about 100 m of yours, both may use the same map. It’s worked out from the pin that was added first and marks the take-off there, so the other person could see that position. It doesn’t show a name, whose pin it was, or that the map is shared.
+
+**Maps and photos.** In the app, you place your pin on Apple’s map, so Apple can tell which area you looked at. In the web app, your browser loads that map’s pictures from the NSW Government’s imagery service, which receives your IP address and the area you looked at. To draw a spot’s map, our server asks the NSW or Queensland Government’s imagery service for an aerial photo of roughly 1.4 km around it, without the spot’s name or anything about you.
+
+**Counts, ratings, and logs.** Secret Spots aren’t kept in our usage counts, and ratings you give surfs there aren’t sent to us. We don’t write a spot’s name or position in our logs. Logs can show a spot’s random ID alongside your IP address.
+
+**Your surfs.** Surfs are matched to your Secret Spots on your device. Your journal, which syncs through your private iCloud, records the spot’s random ID and how far away you were, beside the surf’s own track.
+
+**On your devices.** For widgets and Apple Watch complications, your devices keep the names and scores of your spots, and the identifier used to fetch them. Forecast pages kept on Android can include your spots too.
+
+**In the web app.** Spots you add after opening an invite link belong to that browser, through the device cookie described below. If you clear the cookie, you lose access to them, but they stay on our server. Delete them before you clear it.
+
+**Changing and deleting them.** You can edit or delete a spot at any time in Secret Spots. Deleting one removes its name, position, and forecasts from our database straight away. Its map and aerial photo go too, unless a spot beside it shares them. In that case the map stays until the last of those spots is deleted, along with the position it was drawn from, with no name or link to you. Moving a pin works the same way for the old position. Working files used to draw a map are cleared later, and copies in backups disappear as those backups are replaced.
+
+Deleting the app doesn’t delete your spots from our server, so delete them in the app first. If you’ve already removed it, installing it again with the same iCloud account should bring them back so you can delete them. If your app has **Settings → Delete my account**, that deletes your spots too, from every device that shares them.
+
 ## The web app
 
 **Invite links and your device.** Anyone can read the forecasts in the web app and send feedback, without an invite. Spot checks and photos are invite-only. Opening a spot-check invite link stores a random device identifier in an essential cookie for up to two years. The server keeps a matching device record: any name you give it, browser information, and when it was first and last seen. This links your submissions to your device without a username or password.
 
-**Which breaks to show.** If you choose to see only starred breaks or those near you, the web app keeps that choice in a preference cookie on your device for up to a year. The cookie holds the choice, the names of your starred breaks and, for Near me, the names of the breaks within the distance you picked, and your browser sends it with each forecast page so the server can draw the shorter list. For Near me the browser asks for your location; the page works out which breaks are nearby itself and keeps your approximate position (rounded to about a kilometre) in the browser’s storage. Your position is never sent to us, though the list of nearby breaks shows roughly which stretch of coast you’re on. Clearing the site’s data in your browser removes all of it.
+**Which breaks to show.** If you choose to see only starred breaks or those near you, the web app keeps that choice in a preference cookie on your device for up to a year. The cookie holds the choice, the names of your starred breaks and, for Near me, the names of the breaks within the distance you picked, and your browser sends it with each forecast page so the server can draw the shorter list. For Near me the browser asks for your location; the page works out which breaks are nearby itself and keeps your approximate position (rounded to about a kilometre) in the browser’s storage. This position is never sent to us, though the list of nearby breaks shows roughly which stretch of coast you’re on. Clearing the site’s data in your browser removes all of it.
 
 **Forecasts kept on Android.** In Android browsers, and in the app you install from them, StokeRanker keeps copies of the forecast pages you open, so they still work without a signal. They stay on your device, aren’t shown once they’re 48 hours old, and go when you clear the site’s data.
 
@@ -82,11 +109,13 @@ If you email us, we receive your address and whatever you write, and use them to
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, and Health as described above, and Google for website analytics on stokeranker.com. We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, and Health as described above, Google for website analytics on stokeranker.com, and the government imagery services described under [Secret Spots](#secret-spots). We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those weather and wave data providers.
 
 ## Keeping and deleting information
 
 Feedback, spot checks (including shared surf ratings), photos, and marks are kept while they’re useful for checking and improving the forecasts; there is no automatic expiry yet. Daily usage counts are kept as one row per install per day, with no automatic expiry yet. Logs, email, and backups are kept on their own schedules.
+
+Secret Spots are kept until you delete them, even if you delete the app or clear your browser’s data; there is no automatic expiry yet. We usually can’t tell from an email which spots are yours, so please delete them yourself. See [Secret Spots](#secret-spots) for what deleting removes.
 
 Shared ratings are deidentified: we do not know which ratings belong to you, so we cannot identify them for deletion in response to a request. Turning off sharing does not erase previous submissions. While sharing is enabled, the app can request removal of a rating using the identifiers held on the submitting device, as described above. You can delete your own web spot checks from the browser that sent them. Clearing browser data does not delete server records and may prevent the web app from recognising earlier submissions. Copies in backups disappear as those backups are replaced. See [How do I delete all my stored data?](/help/#how-do-i-delete-all-my-stored-data) for removing device, iCloud, and Health copies.
 
