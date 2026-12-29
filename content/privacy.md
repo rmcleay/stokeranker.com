@@ -12,6 +12,7 @@ StokeRanker is an independent, non-commercial surf forecasting project run by Ro
 - The app and the web app send us an anonymous count once a day: a random ID they made for themselves, the breaks you follow, which break forecasts you opened, and (in the app) the kinds of board you ride if you said. It tells us how many people use StokeRanker and which wave maps to draw ahead of time.
 - Reading forecasts in the app doesn't ask for your photos, camera, or contacts, and sends nothing that identifies you. It asks for your location only if you choose to use it to pick your area, and that stays on your device.
 - Secret Spots are optional. If you add one, our server keeps its name and exact position under a random identifier for your device, so we can forecast it. It stays secret unless someone else already knows the place and adds it themselves, and even then we don’t tell them about you. [More about Secret Spots](#secret-spots).
+- Surf alerts and SurfClock are off unless you turn them on. While you use them, our server keeps your settings and, if you allow notifications, the token Apple gives the app for reaching your device. [More about alerts and SurfClock](#surf-alerts-and-surfclock).
 - Recorded and imported surfs, tracks, rides, and journal entries sync through your private iCloud. Workouts go to Apple Health only if you allow it. Tracks and motion logs are never sent to our server; shared waves ratings are described below.
 - Our servers see your IP address when you connect, like any website, and may keep it in logs for running and securing the service.
 - What you choose to send through the app or the web app (feedback, spot checks, and photos) is stored so we can check and improve the forecasts. These submissions are separate from your private iCloud journal.
@@ -59,11 +60,31 @@ Recording a surf on the Apple Watch is optional. You can also import surf histor
 
 **Deleting surfs.** Deleting a surf hides it from the journal but retains its data, including its track, on your devices and in iCloud. Deleting the app removes its local journal, not the iCloud copy or submissions already stored on our server. Workouts saved to Apple Health stay there until you delete them in the Health app. See [How do I delete all my stored data?](/help/#how-do-i-delete-all-my-stored-data) for the separate steps.
 
+## Surf alerts and SurfClock
+
+Surf alerts tell you when good surf is coming, and SurfClock sets an alarm only if the morning’s surf is good enough. Both are optional and off until you turn them on, where the app offers them. The app asks to send notifications, or to set alarms, only when you turn on something that needs it.
+
+**What we keep.** Under the random identifier for your device, our server keeps:
+
+- your alert and SurfClock settings, including which breaks to watch, your alarm time, and which mornings you want
+- your time zone, and your choice of surfer, model, and forecast
+- the token Apple gives the app for sending notifications to your device, if you allow them
+- a record of each notification sent: when, and the break, hour, and score it was about, with a scrambled (hashed) copy of the token
+- for SurfClock, each morning’s best break and score, and whether you said yes or no, for about a week.
+
+If you choose your starred breaks, we use the copy of your stars on our server. If you choose all your breaks, the app sends the list of breaks in your area. That shows roughly which stretch of coast you surf. Neither feature sends us your location. We use all this only to decide what to send you and when, and to avoid sending it twice.
+
+**What Apple sees.** Notifications reach you through Apple’s push service, so Apple handles them under [Apple’s privacy policy](https://www.apple.com/legal/privacy/). They say which break, when, and how good it looks. For a Secret Spot they say “one of your Secret Spots” and carry its random ID, never its name.
+
+**On your device.** The alarm itself is set on your device, which also keeps your SurfClock settings and latest answer. Alarms, and notifications the app makes itself, can show a Secret Spot’s name on your screen.
+
+**Turning them off.** You can turn either off in the app at any time. Once both are off, the app has our server delete the token. Your settings and the record of notifications sent stay under your device’s random identifier, with no automatic expiry yet. If your app has **Settings → Delete my account**, that deletes them all. Deleting the app alone doesn’t.
+
 ## Secret Spots
 
 Secret Spots are private breaks you can add for yourself, where the app or web app offers them. They’re optional: if you don’t add one, none of this applies.
 
-**What we keep.** When you add a spot, we store its name, the exact position of your pin, and the way it faces and the kind of break if you give them. We also store what we work out from those, such as its forecast and maps. It’s all kept under a random identifier for your device. We use it to work out the forecasts, rankings, and maps we show you.
+**What we keep.** When you add a spot, we store its name, the exact position of your pin, and the way it faces and the kind of break if you give them. We also store what we work out from those, such as its forecast and maps. It’s all kept under a random identifier for your device. We use it to work out the forecasts, rankings, and maps we show you, and any surf alerts or SurfClock alarms you turn on.
 
 **Who can see them.** Your spots are shown to you on your own devices, and we don’t publish them or list them for anyone else. Someone who already knows the place can add it for themselves. We can’t do anything about that, but we won’t tell them you’ve added it too. Whoever runs our server (Rob) could technically look up a spot’s name and position in the database. Names can also appear in your widgets and on your watch face, where people near you could read them.
 
@@ -81,7 +102,7 @@ Secret Spots are private breaks you can add for yourself, where the app or web a
 
 **In the web app.** Spots you add after opening an invite link belong to that browser, through the device cookie described below. If you clear the cookie, you lose access to them, but they stay on our server. Delete them before you clear it.
 
-**Changing and deleting them.** You can edit or delete a spot at any time in Secret Spots. Deleting one removes its name, position, and forecasts from our database straight away. Its map and aerial photo go too, unless a spot beside it shares them. In that case the map stays until the last of those spots is deleted, along with the position it was drawn from, with no name or link to you. Moving a pin works the same way for the old position. Working files used to draw a map are cleared later, and copies in backups disappear as those backups are replaced.
+**Changing and deleting them.** You can edit or delete a spot at any time in Secret Spots. Deleting one removes the spot, with its name, position, and forecasts, from our database straight away. If you use SurfClock, its record of recent mornings can still name the spot for about a week. Its map and aerial photo go too, unless a spot beside it shares them. In that case the map stays until the last of those spots is deleted, along with the position it was drawn from, with no name or link to you. Moving a pin works the same way for the old position. Working files used to draw a map are cleared later, and copies in backups disappear as those backups are replaced.
 
 Deleting the app doesn’t delete your spots from our server, so delete them in the app first. If you’ve already removed it, installing it again with the same iCloud account should bring them back so you can delete them. If your app has **Settings → Delete my account**, that deletes your spots too, from every device that shares them.
 
@@ -109,13 +130,13 @@ If you email us, we receive your address and whatever you write, and use them to
 
 ## Who else handles information
 
-Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, and Health as described above, Google for website analytics on stokeranker.com, and the government imagery services described under [Secret Spots](#secret-spots). We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those weather and wave data providers.
+Only the hosting and email providers needed to run the service and answer messages, for those purposes alone, plus Apple for maps, iCloud, Health, and notifications as described above, Google for website analytics on stokeranker.com, and the government imagery services described under [Secret Spots](#secret-spots). We may disclose information if the law requires it. The weather and wave data behind the forecasts is fetched by our server; nothing you send is passed to those weather and wave data providers.
 
 ## Keeping and deleting information
 
 Feedback, spot checks (including shared surf ratings), photos, and marks are kept while they’re useful for checking and improving the forecasts; there is no automatic expiry yet. Daily usage counts are kept as one row per install per day, with no automatic expiry yet. Logs, email, and backups are kept on their own schedules.
 
-Secret Spots are kept until you delete them, even if you delete the app or clear your browser’s data; there is no automatic expiry yet. We usually can’t tell from an email which spots are yours, so please delete them yourself. See [Secret Spots](#secret-spots) for what deleting removes.
+Secret Spots are kept until you delete them, even if you delete the app or clear your browser’s data; there is no automatic expiry yet. We usually can’t tell from an email which spots are yours, so please delete them yourself. See [Secret Spots](#secret-spots) for what deleting removes. For alerts and SurfClock, see [Turning them off](#surf-alerts-and-surfclock).
 
 Shared ratings are deidentified: we do not know which ratings belong to you, so we cannot identify them for deletion in response to a request. Turning off sharing does not erase previous submissions. While sharing is enabled, the app can request removal of a rating using the identifiers held on the submitting device, as described above. You can delete your own web spot checks from the browser that sent them. Clearing browser data does not delete server records and may prevent the web app from recognising earlier submissions. Copies in backups disappear as those backups are replaced. See [How do I delete all my stored data?](/help/#how-do-i-delete-all-my-stored-data) for removing device, iCloud, and Health copies.
 
