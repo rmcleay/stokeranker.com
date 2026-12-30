@@ -1,5 +1,164 @@
 # Public breaks grouped north to south by region from stokeranker's break catalogue and regions.yaml.
 # Regenerate with: cd ../stokeranker && uv run --all-packages python ../stokeranker.com/scripts/sync_breaks.py
+- id: discovery-coast
+  name: Discovery Coast
+  breaks:
+  - id: seventeen-seventy
+    name: 1770 (Headland / Bustard Bay)
+  - id: agnes-water
+    name: Agnes Water (Main Beach)
+  - id: workmans-beach
+    name: Workmans Beach
+  - id: chinamans-beach-agnes
+    name: Chinaman's Beach
+  - id: springs-beach-agnes
+    name: Springs Beach (Agnes Water)
+  - id: rules-beach
+    name: Rules Beach
+  - id: nielson-park-bargara
+    name: Nielson Park (Bargara)
+  - id: kellys-beach-bargara
+    name: Kellys Beach (Bargara)
+  - id: elliott-little-beach
+    name: Elliott Little Beach
+  - id: elliott-heads
+    name: Elliott Heads
+- id: fraser-cooloola
+  name: Fraser & Cooloola Coast
+  breaks:
+  - id: kgari-indian-head
+    name: K'gari (Indian Head / Waddy Point)
+  - id: kgari-eurong
+    name: K'gari (Eurong / 75 Mile Beach)
+  - id: rainbow-beach
+    name: Rainbow Beach
+  - id: double-island-point
+    name: Double Island Point
+  - id: teewah-beach
+    name: Teewah Beach
+- id: sunshine-coast
+  name: Sunshine Coast
+  breaks:
+  - id: noosa-north-shore
+    name: Noosa North Shore
+  - id: granite-bay
+    name: Granite Bay
+  - id: tea-tree-bay
+    name: Tea Tree Bay
+  - id: noosa-national-park
+    name: Noosa National Park (Boiling Pot)
+  - id: noosa-first-point
+    name: Noosa First Point
+  - id: noosa-main-beach
+    name: Noosa Main Beach
+  - id: alexandria-bay
+    name: Alexandria Bay
+  - id: sunshine-beach
+    name: Sunshine Beach
+  - id: castaways-beach
+    name: Castaways Beach
+  - id: peregian-beach
+    name: Peregian Beach
+  - id: coolum
+    name: Coolum Beach
+  - id: point-arkwright
+    name: Point Arkwright / Coolum Bays
+  - id: yaroomba
+    name: Yaroomba
+  - id: marcoola
+    name: Marcoola
+  - id: mudjimba
+    name: Mudjimba
+  - id: maroochydore
+    name: Maroochydore
+  - id: alexandra-headland
+    name: Alexandra Headland
+  - id: point-cartwright
+    name: Point Cartwright
+  - id: mooloolaba
+    name: Mooloolaba
+  - id: kawana
+    name: Kawana (Buddina)
+  - id: wurtulla
+    name: Wurtulla / Bokarina
+  - id: currimundi
+    name: Currimundi
+  - id: dicky-beach
+    name: Dicky Beach
+  - id: moffat-beach
+    name: Moffat Beach
+  - id: shelly-beach-caloundra
+    name: Shelly Beach (Caloundra)
+  - id: kings-beach
+    name: Kings Beach
+- id: moreton-bay-islands
+  name: Moreton Bay Islands
+  breaks:
+  - id: north-point-moreton
+    name: North Point (Moreton Island)
+  - id: woorim-bribie
+    name: Woorim (Bribie Island)
+  - id: moreton-eastern-beach
+    name: Moreton Island (Eastern Beach)
+  - id: flinders-beach
+    name: Flinders Beach
+  - id: deadmans-beach
+    name: Deadmans Beach
+  - id: cylinder-beach
+    name: Cylinder Beach
+  - id: frenchmans-beach
+    name: Frenchmans Beach
+  - id: south-gorge
+    name: South Gorge
+  - id: stradbroke-main-beach
+    name: Main Beach (Stradbroke)
+- id: gold-coast
+  name: Gold Coast
+  breaks:
+  - id: south-stradbroke
+    name: South Stradbroke (TOS)
+  - id: the-spit
+    name: The Spit (Gold Coast)
+  - id: gold-coast-main-beach
+    name: Main Beach (Gold Coast)
+  - id: narrowneck
+    name: Narrowneck
+  - id: surfers-paradise
+    name: Surfers Paradise
+  - id: kurrawa
+    name: Kurrawa (Broadbeach)
+  - id: mermaid-beach
+    name: Mermaid Beach
+  - id: nobby-beach
+    name: Nobby Beach
+  - id: miami
+    name: Miami
+  - id: north-burleigh
+    name: North Burleigh
+  - id: burleigh-heads
+    name: Burleigh Heads
+  - id: tallebudgera
+    name: Tallebudgera
+  - id: palm-beach-qld
+    name: Palm Beach (QLD)
+  - id: currumbin-alley
+    name: Currumbin Alley
+  - id: tugun
+    name: Tugun
+  - id: bilinga
+    name: Bilinga
+  - id: north-kirra
+    name: North Kirra
+  - id: snapper-rocks
+    name: Snapper Rocks
+  - id: rainbow-bay
+    name: Rainbow Bay
+  - id: greenmount
+    name: Greenmount
+  - id: kirra
+    name: Kirra
+  - id: coolangatta
+    name: Coolangatta
 - id: northern-rivers
   name: Northern Rivers
   breaks:

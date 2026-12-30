@@ -32,11 +32,11 @@ The app has the board, the swell map, and Sea & Wind in tabs, and opens full scr
 
 ## Where does it cover?
 
-267 breaks on the NSW coast, from Tweed Heads to the Victorian border. The South Coast, from Garie Beach down, is new. North to south — tap any break to open its forecast:
+339 breaks, from 1770 to the Vic border. Queensland, from the Gold Coast up to 1770, is new. North to south — tap any break to open its forecast:
 
 {{< breaks-list >}}
 
-Queensland is next. Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
+Each break is modelled on its own seabed, rather than one forecast for the whole coastline.
 
 ## How do I choose which breaks I see?
 
