@@ -17,7 +17,7 @@ Yes. It costs $0, with no ads and no subscription.
 
 ## Which devices does it support?
 
-The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. The iPhone and iPad app also has Home Screen and Lock Screen widgets. On Android, StokeRanker installs from your browser, for forecasts only: it doesn’t record surfs, and there’s no Wear OS app. The web app works in any modern browser, also for forecasts only.
+The native app is built for iPhone and iPad running iOS or iPadOS 26 or later. Recording surfs needs an Apple Watch with watchOS 26 or later, paired with your iPhone. The iPhone and iPad app also has Home Screen and Lock Screen widgets, and from version 1.2 there are complications for your Apple Watch face. On Android, StokeRanker installs from your browser, for forecasts only: it doesn’t record surfs, and there’s no Wear OS app. The web app works in any modern browser, also for forecasts only.
 
 ## How do I install it on Android?
 
@@ -46,15 +46,40 @@ In the web app, the Breaks menu lists your starred breaks and your area’s. **S
 
 ## Can I plan a surf with friends?
 
-Yes: **Surf Together**. Tap **Just me** (the Surf with menu) above the forecast and add up to three friends, each with how they like to surf (mellow, all-round or performance) and the boards they ride. The board then ranks every break for the group: the big number is the group’s score, the lowest of anyone’s at that break and hour, and each rider’s own score sits beside it. Your friends’ names stay on your devices (and in your iCloud on iPhone and iPad); only how each of you surfs and your boards are sent, to score the group. It works in the app and the web app.
+Yes: **Surf Together**. Tap **Just me** (the Surf with menu) above the forecast and add up to three friends, each with how they like to surf (all-round, learner, mellow or performance) and the boards they ride. The board then ranks every break for the group: the big number is the group’s score, the lowest of anyone’s at that break and hour, and each rider’s own score sits beside it. Your friends’ names stay on your devices (and in your iCloud on iPhone and iPad); only how each of you surfs and your boards are sent, to score the group. It works in the app and the web app.
 
 ## What’s the swell map?
 
 The **Map** tab shows every break’s score along the coast. Zoom in and the swell appears: wave height in colour, with the swell and wind moving across the water, worked out from our own wave model near the coast. Press play to step through the next three days, or tap a break for its score, wind and swell at that hour.
 
+From version 1.2 of the iPhone and iPad app, you can zoom right in over a beach to see where the waves should peel, section, or close out.
+
+## What are Secret Spots?
+
+Breaks of your own that we don’t list, on iPhone and iPad from version 1.2. Drop a pin where you take off, name it, and StokeRanker forecasts it and ranks it with the rest. The first forecast takes from a few seconds to a few minutes. You can add up to five. They show on your own devices, and we don’t list them for anyone else. See [what we keep about Secret Spots](/privacy/#secret-spots).
+
+## How do surf alerts and SurfClock work?
+
+Both are on iPhone and iPad from version 1.2, under **Settings → Surf alerts**, and both are off until you turn them on.
+
+- **Surf alerts** tell you when good or epic surf is coming tomorrow or the day after. Choose your starred breaks, all the breaks in your area, or only the ones you pick.
+- **SurfClock** is an alarm that only rings when the morning’s surf is worth getting up for. Choose how good it needs to be for each day of the week. If the forecast is good enough, it asks you at about 8 pm the evening before, and rings only if you say yes. Or have it set the alarm without asking.
+
+## Who is the Learner setting for?
+
+Someone who’s catching green waves and starting to turn. It scores small, clean, gentle waves highest, at breaks that suit learners. It doesn’t know about rips, rocks, or crowds, so check the beach yourself and go with someone who knows it. Choose it as your surfer type in the settings.
+
+## Can I see further than a week ahead?
+
+From version 1.2 of the iPhone and iPad app, yes. Turn on days 8 to 10 in Settings for a rough guess at the bottom of **Week**. They’re labels rather than scores, because forecasts that far out change a lot.
+
+## Can I back up my surfs?
+
+Yes, from version 1.2: **Settings → Back up and restore** keeps your surfs, boards, spots, and medals in one file.
+
 ## What do the scores mean?
 
-Each break gets a score out of 100 for each session, with a plain-word summary from *unsurfable* to *good*. The score depends on the surfer profile you choose (All-round, Mellow, or Performance), so a mellow morning and a punchy performance session can rank the breaks differently. Open a break to see the swell, wind, tide, and shelter behind its score. A higher score is an estimate, not a promise of good or safe surf.
+Each break gets a score out of 100 for each session, with a plain-word summary from *unsurfable* to *good*. The score depends on the surfer profile you choose (All-round, Learner, Mellow, or Performance), so a mellow morning and a punchy performance session can rank the breaks differently. Open a break to see the swell, wind, tide, and shelter behind its score. A higher score is an estimate, not a promise of good or safe surf.
 
 ## How accurate is it?
 
@@ -67,7 +92,7 @@ That’s using the same day’s forecast and the measured wind, so days ahead wi
 The forecast source (ECMWF or GFS) supplies the wind and waves. The scoring model decides what those conditions mean at each break, so you can pick the one that suits how you surf:
 
 - **Everyday** scores the typical wave at each break. It suits surfers who want a wave every few minutes, and it is the fixed reference other models are measured against.
-- **Live-Buoy Sets** lets the sets decide on small days, less a charge for the wait between them, and corrects today’s swell to the nearest live wave buoy: Sydney, Crowdy Head, Coffs Harbour, or Byron Bay. It suits surfers happy to sit and wait for a set. The buoy correction helps most on southerly swell days at sheltered breaks, and only changes the first day of the forecast.
+- **Live-Buoy Sets** lets the sets decide on small days, less a charge for the wait between them, and corrects today’s swell to the nearest live wave buoy, from Queensland’s down to Eden. It suits surfers happy to sit and wait for a set. The buoy correction helps most on southerly swell days at sheltered breaks, and only changes the first day of the forecast.
 
 You can switch the model and the forecast source separately. The models keep improving: rated surfs logged on the beach are checked against every model, the models are refitted as the checks build up, and new ones are added as they’re tested. Telling Rob which combination matched the beach is the most useful feedback you can send.
 

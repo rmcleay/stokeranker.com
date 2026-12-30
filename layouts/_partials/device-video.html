@@ -1,0 +1,5 @@
+{{- /* A framed device picture whose screen plays a short silent loop from assets/video/<video>.mp4 (600 px wide, H.264).
+   The picture shows first, and stays for anyone who asks for reduced motion; the script in home.html plays the loop
+   only while it's on screen. Call as device.html, plus "video". */ -}}
+{{- $v := resources.Get (printf "video/%s.mp4" .video) | fingerprint -}}
+<div class="device-video">{{ partial "device.html" . }}<video muted loop playsinline preload="none" src="{{ $v.RelPermalink }}" aria-hidden="true" hidden></video><button type="button" class="video-toggle" hidden>Pause</button></div>

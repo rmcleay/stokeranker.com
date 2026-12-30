@@ -6,11 +6,12 @@
       <h1>Where to surf, <span>and why.</span></h1>
       <p class="lede">StokeRanker ranks 339 breaks, from 1770 to the Vic border, for the session you can actually surf, shows the reasons behind every score, and tracks your surfs on Apple Watch.</p>
       <div class="actions">{{ partial "cta.html" . }}{{ partial "android.html" . }}<a class="ghost" href="{{ site.Params.webApp }}" rel="noopener">Open the web app ↗</a></div>
+      <p class="hero-new"><strong>New in 1.2</strong> <a href="#secret-spots">Secret Spots</a>, <a href="#surfclock">SurfClock</a>, and <a href="#learner">a Learner setting</a></p>
       <ul class="chips" aria-label="At a glance"><li>Free</li><li>No ads</li><li>iPhone, iPad, Apple Watch, Android, and the web</li></ul>
     </div>
     <div class="stage" role="group" aria-label="StokeRanker on iPad, iPhone, and Apple Watch">
-      {{ partial "device.html" (dict "name" "ipad-forecast" "width" 560 "class" "stage-back" "eager" true "alt" "StokeRanker on iPad: Tuesday’s dawn session ranks Park Beach first at 82, good, then Mullaway and Sawtell Main at 78, with Park Beach’s hour-by-hour chart, wind, swell, and tide.") }}
-      {{ partial "device.html" (dict "name" "iphone-sessions" "width" 250 "class" "stage-front" "eager" true "alt" "StokeRanker on iPhone: Monday’s late session ranks Woolgoolga Back Beach first at 78, fair to good, then Shellys at 60 and Mullawarra Beach at 43.") }}
+      {{ partial "device.html" (dict "name" "ipad-forecast" "width" 560 "class" "stage-back" "eager" true "alt" "StokeRanker on iPad: Saturday’s mid-morning session ranks Angourie Point first at 93, good, then Norries Head at 92 and Goanna Headland at 91, with Angourie’s hour-by-hour chart, wind, and swell.") }}
+      {{ partial "device.html" (dict "name" "iphone-sessions" "width" 250 "class" "stage-front" "eager" true "alt" "StokeRanker on iPhone: Saturday’s mid-morning session ranks Angourie Point first at 93, good, then Norries Head at 92, Goanna Headland at 91, and Skennars Head at 91.") }}
       {{ partial "device.html" (dict "name" "watch-lastwave" "width" 190 "class" "stage-watch" "eager" true "alt" "StokeRanker on Apple Watch while surfing Emerald Beach: 17 minutes 35 in the water, and the last wave, wave 3, was 76 metres long at a top speed of 15.6 km/h.") }}
     </div>
   </div>
@@ -32,7 +33,7 @@
 <section class="wrap quick-breaks" aria-labelledby="quick-breaks">
   <h2 id="quick-breaks">Surf forecasts, break by break</h2>
   <ul>
-  {{- range slice "duranbah" "the-pass" "lennox-point" "angourie-point" "shellys" "diggers-beach" "sawtell-main" "crescent-head" "flynns-beach" "merewether" "north-narrabeen" "bondi" }}
+  {{- range slice "noosa-first-point" "burleigh-heads" "snapper-rocks" "duranbah" "the-pass" "lennox-point" "angourie-point" "shellys" "diggers-beach" "sawtell-main" "crescent-head" "flynns-beach" "merewether" "north-narrabeen" "bondi" }}
     <li><a href="{{ $web }}/{{ . }}/forecast">{{ with index $names . }}{{ . }}{{ else }}{{ errorf "home.html: a quick-breaks id isn't in data/breaks.yaml" }}{{ end }}</a></li>
   {{- end }}
   </ul>
@@ -48,13 +49,43 @@
 <section id="features" class="section wrap">
   <div class="section-heading centered"><p class="eyebrow">A little local knowledge</p><h2>Same swell. Different beach.</h2><p>A headland, the tide, and the angle of the swell can change the story. StokeRanker models those differences for each break.</p></div>
   <div class="cards">
-    <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "compare" "width" 380 "alt" "Session list: Woolgoolga Back Beach first at 78, fair to good, held back by light onshore, then Shellys at 60.") }}</div><div class="shot-text"><p class="kicker">Compare</p><h3>Pick a session, see the options.</h3><p>Breaks ranked for the session you can surf.</p></div></article>
-    <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "understand" "width" 380 "alt" "Mullaway scored 80, good: 0.7 m sets peeling, 14 knot south-south-westerly offshore, 0.7 m rising tide.") }}</div><div class="shot-text"><p class="kicker">Understand</p><h3>Every score has its reasons.</h3><p>Swell, wind and tide, added up for you.</p></div></article>
+    <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "compare" "width" 380 "alt" "Session list for mid-morning: Angourie Point first at 93, good, with a clean swell, peeling nicely.") }}</div><div class="shot-text"><p class="kicker">Compare</p><h3>Pick a session, see the options.</h3><p>Breaks ranked for the session you can surf.</p></div></article>
+    <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "understand" "width" 380 "alt" "Angourie Point scored 93, good, first of 59 breaks near Byron Bay: 1.0 m sets and an 11 knot southerly offshore, clean.") }}</div><div class="shot-text"><p class="kicker">Understand</p><h3>Every score has its reasons.</h3><p>Swell, wind and tide, added up for you.</p></div></article>
     <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "plan" "width" 380 "alt" "Week board: a row per break and a cell per session, darker where the score is higher.") }}</div><div class="shot-text"><p class="kicker">Plan</p><h3>Find a window in the week.</h3><p>Every break, every session, seven days.</p></div></article>
     <article class="card shot-card"><div class="snip">{{ partial "snippet.html" (dict "name" "explore" "width" 380 "alt" "Break map at Mullaway: a left of about 40 m and rights of about 50 and 90 m, with a closing-out stretch between.") }}</div><div class="shot-text"><p class="kicker">Explore</p><h3>Put the forecast on the coast.</h3><p>Where along the beach the waves should break.</p><a class="more" href="{{ "/where-it-breaks/" | relURL }}">Where it breaks <span aria-hidden="true">→</span></a></div></article>
     <article class="card shot-card"><div class="snip inset bare">{{ partial "snippet.html" (dict "name" "record" "width" 380 "alt" "Apple Watch during a surf at Emerald Beach: 17 minutes 35 in the water, and the last wave was 76 metres long.") }}</div><div class="shot-text"><p class="kicker">Record</p><h3>Log your surfs from your wrist.</h3><p>Start on Apple Watch. Every ride is mapped and timed.</p><a class="more" href="{{ "/surfs/" | relURL }}">Surf tracking <span aria-hidden="true">→</span></a></div></article>
     <article class="card shot-card"><div class="snip inset">{{ partial "snippet.html" (dict "name" "lookback" "width" 380 "alt" "A surf at Emerald Beach rated 3 out of 5: four rides drawn on the satellite view, longest 81 metres, top speed 21.2 km/h.") }}</div><div class="shot-text"><p class="kicker">Look back</p><h3>See what the forecast said.</h3><p>Rate each surf, then check it against the forecast.</p><a class="more" href="{{ "/surfs/#scoreboard" | relURL }}">The Scoreboard <span aria-hidden="true">→</span></a></div></article>
-    <article class="card shot-card card-wide"><div class="snip">{{ partial "snippet.html" (dict "name" "widgets" "width" 560 "alt" "Best Now widget: Laggers Point at 90 out of 100, good, 0.6 m, then Woolgoolga and Wategos for the next hours.") }}</div><div class="shot-text"><p class="kicker">Glance</p><h3>The forecast without opening the app.</h3><p>Home Screen and Lock Screen widgets: the best break now, the best sessions left today, and Sea &amp; Wind.</p></div></article>
+    <article class="card shot-card card-wide"><div class="snip">{{ partial "snippet.html" (dict "name" "widgets" "width" 560 "alt" "Best Now widget: Laggers Point at 90 out of 100, good, 0.6 m, then Woolgoolga and Wategos for the next hours.") }}</div><div class="shot-text"><p class="kicker">Glance</p><h3>The forecast without opening the app.</h3><p>Widgets for your Home Screen and Lock Screen, and new complications for your Apple Watch: the best break now, the best sessions left today, and Sea &amp; Wind.</p></div></article>
+  </div>
+</section>
+
+<section id="queensland" class="section tint">
+  <div class="wrap row">
+    <div class="row-copy"><p class="eyebrow">New · Queensland</p><h2>We crossed the border.</h2><p>72 Queensland breaks, from Snapper Rocks up to 1770: the Gold Coast, Straddie, Moreton Island, the Sunshine Coast, Noosa, and K’gari. Each one is scored for every hour of daylight, with the reasons behind it.</p><a class="more" href="{{ "/help/#where-does-it-cover" | relURL }}">See every break <span aria-hidden="true">→</span></a></div>
+    <figure class="row-shot">{{ partial "device.html" (dict "name" "iphone-queensland" "width" 300 "alt" "StokeRanker map on iPhone, Saturday at 9am: scores along the Queensland coast from North Stradbroke Island to the Gold Coast, with wave height in colour near the shore.") }}</figure>
+  </div>
+</section>
+
+<section id="secret-spots" class="section">
+  <div class="wrap row reverse">
+    <div class="row-copy"><p class="eyebrow">New in 1.2 · Secret Spots</p><h2>Got a spot you don’t talk about?</h2><p>Drop a pin where you take off and give it a name. StokeRanker forecasts it and ranks it with the rest. Add up to five.</p><p>Your spots show on your own devices, and we don’t list them for anyone else. Our server keeps the pin so it can work out the forecast, and deletes it when you delete the spot. <a href="{{ "/privacy/#secret-spots" | relURL }}">How Secret Spots stay private</a></p><p class="platforms">On iPhone and iPad</p></div>
+    <figure class="row-shot">{{ partial "device.html" (dict "name" "iphone-secret-spots" "width" 300 "alt" "StokeRanker on iPhone: a made-up Secret Spot called The Usual ranks first at 78, good, clean and lined up, ahead of Lighthouse Beach at Ballina on 74 and Wategos on 69.") }}</figure>
+  </div>
+</section>
+
+<section id="surfclock" class="band">
+  <div class="wrap band-grid">
+    <div class="band-copy">
+      <p class="eyebrow">New in 1.2 · SurfClock and surf alerts</p>
+      <h2>Sleep in or paddle out.</h2>
+      <p>SurfClock is an alarm that only rings when the surf’s worth getting up for. Choose your breaks and how good they need to be. If tomorrow morning looks good enough, it can ask you the evening before or just set the alarm. If not, sleep in.</p>
+      <p>Each day has its own setting, so you can be fussier on work days. And surf alerts tell you when good or epic surf is coming tomorrow or the day after.</p>
+      <p class="platforms">On iPhone and iPad</p>
+    </div>
+    <div class="phones">
+      {{ partial "device.html" (dict "name" "iphone-surfclock" "width" 270 "alt" "StokeRanker in dark mode asks: Wake you at 5:00 am? Angourie Point at 6 am, epic, 90 out of 100, with buttons to set the alarm or skip tomorrow.") }}
+      {{ partial "device.html" (dict "name" "iphone-surfclock-days" "width" 270 "alt" "SurfClock settings: epic only from Monday to Friday, good or better on Saturday and Sunday, ringing before dawn.") }}
+    </div>
   </div>
 </section>
 
@@ -67,10 +98,10 @@
 
 <section class="section">
   <div class="wrap row reverse">
-    <div class="row-copy"><p class="eyebrow">On the map</p><h2>From the whole coast to a single beach.</h2><p>See every break’s score along the coast, then zoom in and the swell itself appears: wave height in colour, with the swell and wind moving across the water. Press play to watch the next three days roll in, or tap a break for its wind and swell.</p></div>
-    <figure class="row-shot pair">
-      {{ partial "device.html" (dict "name" "ipad-map-zoom" "width" 620 "alt" "StokeRanker map zoomed in to Woolgoolga on iPad: satellite view with cards for Woolgoolga Back Beach, 78, and Woolgoolga Beach, 2, each showing wind and swell direction dials.") }}
-      {{ partial "device.html" (dict "name" "iphone-swell-map" "width" 200 "class" "pair-front" "alt" "StokeRanker swell map on iPhone zoomed in to Byron Bay on Tuesday at 3pm: wave height in colour along the coast, with Wategos at 80 and its wind and swell dials.") }}
+    <div class="row-copy"><p class="eyebrow">On the map</p><h2>From the whole coast to a single beach.</h2><p>See every break’s score along the coast, then zoom in and the swell itself appears: wave height in colour, with the swell and wind moving across the water. Press play to watch the next three days roll in.</p><p><strong>New in 1.2:</strong> zoom right in over a beach to see where the waves should peel, section, or close out.</p><a class="more" href="{{ "/where-it-breaks/" | relURL }}">Where it breaks <span aria-hidden="true">→</span></a></div>
+    <figure class="row-shot phones">
+      {{ partial "device-video.html" (dict "name" "iphone-swell-map" "video" "swell-map" "width" 290 "alt" "StokeRanker swell map on iPhone at Byron Bay: wave height in colour along the coast, with the swell and wind moving across the water as the hours play.") }}
+      {{ partial "device.html" (dict "name" "iphone-peel" "width" 290 "alt" "StokeRanker map zoomed in to Skennars Head, scored 81: a right peeling for about 220 m along the point in blue, then a hatched orange stretch that closes out.") }}
     </figure>
   </div>
 </section>
@@ -93,7 +124,7 @@
 <section class="band">
   <div class="wrap band-grid">
     <div class="band-copy">
-      <p class="eyebrow">New · Surf tracking on Apple Watch</p>
+      <p class="eyebrow">Surf tracking on Apple Watch</p>
       <h2>Every wave, counted.</h2>
       <p>Have an Apple Watch? Want to measure how much stoke you’re getting? Start a surf with a turn of the crown, and StokeRanker maps every ride, counts your waves, and keeps score: your best rides, favourite breaks, and time in the water, week by week, with medals to earn and share.</p>
       <a class="button light" href="{{ "/surfs/" | relURL }}">See surf tracking <span aria-hidden="true">→</span></a>
@@ -105,12 +136,23 @@
   </div>
 </section>
 
+<section id="learner" class="section tint">
+  <div class="wrap row">
+    <div class="row-copy"><p class="eyebrow">New in 1.2 · Learner</p><h2>A great day at Angourie isn’t a great day to learn there.</h2><p>Set your surfer type to Learner and StokeRanker looks for small, clean, gentle waves at breaks that suit learners. It’s for someone who’s catching green waves and starting to turn.</p><p>It doesn’t know about rips, rocks, or crowds. Check the beach yourself, and go with someone who knows it.</p></div>
+    <figure class="score-pair">
+      <div><p class="kicker">All-round</p>{{ partial "snippet.html" (dict "name" "learner-allround" "width" 330 "alt" "Angourie Point, Saturday at 9am, for an all-round surfer: 90, good.") }}</div>
+      <div><p class="kicker">Learner</p>{{ partial "snippet.html" (dict "name" "learner-learner" "width" 330 "alt" "Angourie Point, the same hour, for a learner: 25, very poor.") }}</div>
+      <figcaption>Angourie Point, Saturday 9 am. Same hour, same surf.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="models" class="section wrap">
   <div class="story-grid">
     <div><p class="eyebrow">Pick your model</p><h2>Score it the way you surf.</h2><p>The same forecast can be read more than one way. Choose the scoring model that matches how you like to surf, and switch whenever you want a second opinion. You can also switch the forecast itself, between ECMWF and GFS.</p><p>The models keep getting better. Every surf rated on the beach is checked against what each model said, and the models are refitted as the checks build up. New models join the list as they’re tested, and the forecast starts from whichever one has matched the beach best.</p></div>
     <ol class="model-list">
       <li><strong>Everyday</strong><p>Scores the typical wave at each break. For surfers who want a wave every few minutes. The fixed reference, built by hand from local knowledge.</p></li>
-      <li><strong>Live-Buoy Sets</strong><p>On small days the sets decide the score, less a charge for the wait between them, and today’s swell is corrected to the nearest live wave buoy: Sydney, Crowdy Head, Coffs Harbour, or Byron Bay. For surfers happy to sit and wait for a set, and best on southerly swell days at sheltered breaks.</p></li>
+      <li><strong>Live-Buoy Sets</strong><p>On small days the sets decide the score, less a charge for the wait between them, and today’s swell is corrected to the nearest live wave buoy, from Queensland’s down to Eden. For surfers happy to sit and wait for a set, and best on southerly swell days at sheltered breaks.</p></li>
     </ol>
   </div>
 </section>
@@ -123,4 +165,15 @@
 </section>
 
 {{ partial "access.html" . }}
+<script>
+document.querySelectorAll('.device-video').forEach(function(box){
+  var v=box.querySelector('video'),b=box.querySelector('button'),stopped=false;
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  b.hidden=false;
+  function play(){v.play().then(function(){v.hidden=false}).catch(function(){b.hidden=true})}
+  b.onclick=function(){stopped=!stopped;b.textContent=stopped?'Play':'Pause';b.setAttribute('aria-label',b.textContent+' the map video');stopped?v.pause():play()};
+  b.setAttribute('aria-label','Pause the map video');
+  new IntersectionObserver(function(e){if(stopped)return;e[0].isIntersecting?play():v.pause()},{threshold:.3}).observe(box);
+});
+</script>
 {{ end }}
